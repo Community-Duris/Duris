@@ -9,6 +9,7 @@
 #include "classes/epic_skills.h"
 #include "world/epic.h"
 #include "world/epic_transaction.h"
+#include "world/epic_bank.h"
 #include "net/gmcp.h"
 #include <algorithm>
 #include <cassert>
@@ -91,6 +92,15 @@ bool do_save_silent(P_char ch, int)
 	refreshed_at_save = refreshes;
 	++saves;
 	return true;
+}
+// epic_transaction.c's bank-level spend gate (world/epic.c); the pupil can spend.
+bool epic_level_can_spend(P_char)
+{
+	return true;
+}
+bool epic_reason_is_spend(epic_reason_type)
+{
+	return false;
 }
 void CharWait(P_char ch, int)
 {
@@ -183,7 +193,8 @@ static void bought(int before, int learned)
 	// Repeated worker completions must not charge or refresh again.
 	epic_transaction_handle_completions(&completion, 1);
 	const int multiplier = 1 + before / 30;
-	assert(pc.epics == 10000 - 150 * multiplier);
+	// epic.skill.costMultiplier (5, was a hard-coded 3) x the toughness base cost (50).
+	assert(pc.epics == 10000 - 250 * multiplier);
 	assert(GET_MONEY(&pupil) == 10000000 - 1000000 * multiplier);
 	assert(pc.skills[SKILL_TOUGHNESS].learned == learned &&
 	       pc.skills[SKILL_TOUGHNESS].taught == learned);
@@ -227,9 +238,9 @@ int main(int argc, char **argv)
 		unchanged();
 		assert(feedback.find("not yet mastered") != std::string::npos);
 		reset(56);
-		pc.epics = 149;
+		pc.epics = 249;
 		practice();
-		assert(pc.epics == 149 && GET_MONEY(&pupil) == 10000000 && !cash_charges && !saves);
+		assert(pc.epics == 249 && GET_MONEY(&pupil) == 10000000 && !cash_charges && !saves);
 		reset(56);
 		pupil.points.cash[0] = 999999;
 		practice();
@@ -302,7 +313,7 @@ int main(int argc, char **argv)
 			assert(feedback.find("being refunded") != std::string::npos);
 			epic_command_payload refund{};
 			assert(epic_command_decode_payload(ledger.back(), &refund));
-			assert(refund.delta == 150 &&
+			assert(refund.delta == 250 &&
 			       refund.reason == epic_reason_type::epic_skill_refund);
 		}
 		reset(56);

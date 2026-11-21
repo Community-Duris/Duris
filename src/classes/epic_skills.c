@@ -10,6 +10,7 @@
 #include <string.h>
 #include "combat/damage.h"
 #include "world/epic.h"
+#include "world/epic_bank.h"
 #include "world/epic_transaction.h"
 #include "classes/skills.h"
 #include "magic/spells.h"
@@ -464,8 +465,9 @@ int epic_teacher(P_char ch, P_char pl, int cmd, char *arg)
 	}
 
 	cost_mod = 1 + GET_CHAR_SKILL(pl, skl) / get_property("epic.progressFactor", 30);
-	// For the 2015-6 wipe, doubling cash cost and tripling the epic point cost.
-	epics_cost = 3 * (int)(cost_mod * pReward->points_cost);
+	// For the 2015-6 wipe, doubling cash cost and tripling the epic point cost. The epic
+	// multiplier is now epic.skill.costMultiplier (5), since epics are banked only at 56.
+	epics_cost = epic_skill_cost_multiplier() * (int)(cost_mod * pReward->points_cost);
 	coins_cost = 2 * (int)(cost_mod * pReward->coins);
 
 	if (IS_MULTICLASS_PC(pl) && !IS_SET(pReward->classes, pl->player.m_class) &&
@@ -652,7 +654,7 @@ int epic_teacher(P_char ch, P_char pl, int cmd, char *arg)
 				     EPIC_COMMAND_REQUIRE_FUNDS, critical_source_site::command,
 				     critical_deadline_class::interactive,
 				     epic_skill_purchase_committed, &context, sizeof(context)))
-		send_to_char("The epic transaction service is busy. Please try again.\n", pl);
+		epic_report_spend_failure(pl);
 	return TRUE;
 }
 

@@ -37,6 +37,7 @@
 #include "persistence/deferred_save_policy.h"
 #include "persistence/persistence_checkpoint.h"
 #include "world/epic.h"
+#include "world/epic_bank.h"
 #include "world/epic_transaction.h"
 #include "core/files.h"
 #include "net/gmcp.h"
@@ -4662,10 +4663,11 @@ void do_quaff(P_char ch, char *argument, int /*cmd*/)
 		return;
 	}
 
-	if (OBJ_VNUM(bottle) == VOBJ_EPIC_BOTTLE_EPICS && !epic_level_can_gain(ch))
+	// Epic potions hold points, and points are kept only from epic.bank.minLevel.
+	if (OBJ_VNUM(bottle) == VOBJ_EPIC_BOTTLE_EPICS && !epic_level_can_bank(ch))
 	{
 		send_to_char_f(ch, "You must reach level %d before you can quaff epic potions.\r\n",
-			       epic_gain_min_level());
+			       epic_bank_min_level());
 		return;
 	}
 
@@ -7387,7 +7389,7 @@ void ascend_theurgist(P_char ch)
 				     EPIC_COMMAND_REQUIRE_FUNDS, critical_source_site::command,
 				     critical_deadline_class::interactive, ascend_committed,
 				     &context, sizeof(context)))
-		send_to_char("The epic transaction service is busy. Please try again.\n", ch);
+		epic_report_spend_failure(ch);
 }
 
 void do_ascend(P_char ch, char * /*arg*/, int /*cmd*/)
@@ -7449,8 +7451,7 @@ void do_ascend(P_char ch, char * /*arg*/, int /*cmd*/)
 					     critical_source_site::command,
 					     critical_deadline_class::interactive, ascend_committed,
 					     &context, sizeof(context)))
-			send_to_char("The epic transaction service is busy. Please try again.\n",
-				     ch);
+			epic_report_spend_failure(ch);
 		return;
 	}
 
@@ -7476,7 +7477,7 @@ void do_ascend(P_char ch, char * /*arg*/, int /*cmd*/)
 				     EPIC_COMMAND_REQUIRE_FUNDS, critical_source_site::command,
 				     critical_deadline_class::interactive, ascend_committed,
 				     &context, sizeof(context)))
-		send_to_char("The epic transaction service is busy. Please try again.\n", ch);
+		epic_report_spend_failure(ch);
 }
 
 void do_descend(P_char ch, char * /*arg*/, int /*cmd*/)
