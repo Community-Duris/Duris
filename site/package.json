@@ -10,7 +10,7 @@
     "test": "npm run build && python3 test_site.py"
   },
   "dependencies": {
-    "@fontsource/cormorant-garamond": "5.3.0",
+    "@fontsource/cormorant-garamond": "5.3.1",
     "@fontsource/inter": "5.3.0",
     "esbuild": "0.28.2",
     "github-slugger": "2.0.0",
