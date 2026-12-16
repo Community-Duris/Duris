@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "5.3.0",
-    "@fontsource/inter": "5.3.0",
+    "@fontsource/inter": "5.3.2",
     "esbuild": "0.28.2",
     "github-slugger": "2.0.0",
     "highlight.js": "11.12.0",
