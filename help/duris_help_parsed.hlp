@@ -9255,6 +9255,7 @@ slaying anyone under level 40.
 * Pvp
 * Racewars
 * Ship combat
+* Trophy frags
 The following help topics also matched your search:
  Frags
  Trophy frags
@@ -15617,7 +15618,7 @@ Obviously stupid names will not be accepted. If you get one by when noone
 is available to review you, expect to be forced to change it. Profane names
 will result in deletion.
 == See also ==
-* Name change
+* Namechange
 #0
 
 Natures Blessing
@@ -24356,6 +24357,18 @@ Usage: cast 'mass purification'
 See also: Remove Poison, Cure Blind, Cure Disease
 #0
 
+Absorbe
+Absorbe - Last Edited: 2027-01-01
+=================================
+Syntax: absorbe <victim>
+
+An Illithid feeds on a helpless victim in the room. If the feeding completes
+while the victim remains present, the victim dies and the Illithid's hit
+points are restored to their normal maximum.
+==See also==
+Illithid, Drain
+#0
+
 Acc
 Acc - Last Edited: 2027-01-01
 =============================
@@ -24365,6 +24378,16 @@ an alliance, the message goes to your own guild as if you had used gcc.
 Members on parole do not hear it.
 ==See also==
 Alliance, Gcc, Guild
+#0
+
+Account Email
+Account Email - Last Edited: 2027-01-01
+=======================================
+Choose Change registered email address in the account menu to update the
+address associated with the account. Enter the address and confirm that it
+is correct when asked. The change must be saved successfully.
+==See also==
+Password
 #0
 
 Alliance
@@ -24385,6 +24408,60 @@ propose one.
 Acc, Guild, Prestige
 #0
 
+Ally
+Ally - Last Edited: 2027-01-01
+==============================
+Syntax: innate ally
+
+Templars gain Ally at level 41. It switches the attempt to summon allied
+pets from death blows on or off. Activating it again turns the attempt off.
+It is the Theurgist counterpart of Spawn.
+==See also==
+Templar, Theurgist, Spawn
+#0
+
+Anti-Evil
+Anti-Evil - Last Edited: 2027-01-01
+===================================
+Paladins gain Anti-Evil at level 1. This passive ability grants protection
+from evil and the ability to detect good and evil.
+==See also==
+Paladin, Protection From Evil, Innate
+#0
+
+Anti-Good
+Anti-Good - Last Edited: 2027-01-01
+===================================
+Anti-Paladins gain Anti-Good at level 1. This passive ability grants
+protection from good and the ability to detect good and evil.
+==See also==
+Anti-Paladin, Anti-Evil, Detect Good
+#0
+
+Arena
+Arena - Last Edited: 2027-01-01
+===============================
+Syntax: arena
+
+While inside the arena, Arena displays arena statistics and, when
+applicable, side scores and whether the arena is open or closed. It does not
+enter the arena or open it.
+==See also==
+Racewars, Frags
+#0
+
+Attach
+Attach - Last Edited: 2027-01-01
+================================
+Syntax: wear <item> attach
+
+A suitable item can be attached to a worn belt. The belt has three
+attachment slots. An item must be made for belt attachment, and a free slot
+must be available.
+==See also==
+Wear, Belt, Equipment
+#0
+
 Aura of Spell Protection
 Aura of Spell Protection - Last Edited: 2027-01-01
 ==================================================
@@ -24402,6 +24479,88 @@ Clerics of the Holyman path may radiate this aura.
 Holyman, Paladin auras, Aura of Protection
 #0
 
+Axe Mastery
+Axe Mastery - Last Edited: 2027-01-01
+=====================================
+Mountain Dwarves gain Axe Mastery at level 11. This passive ability improves
+hitroll and damroll while an axe is held in the primary weapon slot. The
+innate list calls it axe master.
+==See also==
+Mountain dwarf, Innate
+#0
+
+Battle Frenzy
+Battle Frenzy - Last Edited: 2027-01-01
+=======================================
+Duergar and Dragoons gain Battle Frenzy at level 16. This passive ability
+can trigger an extra strike against a humanoid opponent during melee. It is
+separate from the active Battlerage ability.
+==See also==
+Battlerage, Dragoon, Innate
+#0
+
+Battle of apocalypse
+Battle of apocalypse - Last Edited: 2027-01-01
+==============================================
+After the revelation of the sacking of Tharnadia, the old historian falls
+silent for a short while. His eyes closed, he breathes deeply and mumbles
+briefly under his breath. When he reopens his eyes, a renewed look of vitality
+and vigor washes over his weathered face.
+
+"I fear that the next few months were dire indeed for the surface races. The
+Army of Deep Night's success at Tharnadia emboldened its commanders, and they
+quickly pushed on to the other settlements nearby. Ugta, Kimordril, and
+Ashrumite were destroyed, and the citizens of these towns fled to the last
+bastion of hope left, Woodseer. For a few months, refugees from the other
+towns placed a heavy burden upon the supplies and stockpiles of the city, but
+even the bolstered forces at Woodseer could not stem the approaching tide.
+Woodseer was evacuated as the Army approached, leaving a small number of
+defenders as a sacrifice. In their haste to chase down the mass of life
+fleeing the area, the evils left Woodseer, and the surrounding jungles, mostly
+intact. The town would not be inhabited by sentient beings again for nearly
+800 years."
+
+"After the fall of the major cities upon the surface, the Army fractured and
+sent waves of raiding parties to scour the lands for survivors. For years, the
+remaining surface dwelling peoples of Duris hid amongst the dense forests of
+the continent of Evermeet, where elven magic and centaur mysticism kept the
+Army at bay. The standoff continued until at last the inevitable thrust for
+power within the Army brought about the end of the Deep Night. The infighting
+and factioning within the Army came to a head in the year 572, when an
+assassin's dagger plunged deeply into the neck of the Supreme Commander,
+abruptly ending his morning nap. The bloody battle that ensued in the vacuum
+of power would come to be known as the Battle of Apocalypse..."
+
+At this name, the old man looks visibly shaken and pauses a moment to cough.
+He then lowers his voice and slowly continues.
+
+"...It is said that the Four Riders were summoned, and left nary a soul in
+their wake that was not tainted by their presence. The ground was soaked with
+poisoned blood that coagulated and rose once more as foul blood golems. At the
+bidding of the Riders, the golems destroyed any living thing they came across
+and violated all biologic material..."
+
+Once again the historian pauses, mustering some strength to continue his tale.
+
+"Things were created and unleashed in those hours and days that still lurk in
+the shadows of the world. Things that have no name because we dare not speak
+of them."
+
+With this, the man falls silent and looks off into the distance...
+#0
+
+Battlerage
+Battlerage - Last Edited: 2027-01-01
+====================================
+Syntax: innate battlerage
+
+Duergar gain Battlerage at level 31. It invokes Haste on the user and
+imposes an action delay. It cannot be used again until the innate has
+recovered.
+==See also==
+Haste, Battle Frenzy, Innate
+#0
+
 Beep
 Beep - Last Edited: 2027-01-01
 ==============================
@@ -24413,6 +24572,40 @@ neither send beeps nor use this command.
 Toggle, Say
 #0
 
+Belt
+Belt - Last Edited: 2027-01-01
+==============================
+Syntax: wear <belt> waist
+
+A belt is worn at the waist. A worn belt also supports suitable belt
+attachments. Use equipment to inspect worn items.
+==See also==
+Wear, Attach, Equipment
+#0
+
+Black Kush
+Black Kush - Last Edited: 2027-01-01
+====================================
+Syntax: smoke <herb> <pipe>
+
+Black Kush is a smoking herb that modifies Intelligence, Wisdom and Power,
+lowers Strength and Agility, and changes combat timing. Psionicists also
+receive improved mana regeneration. Blue Haze shortens the duration of a new
+dose.
+==See also==
+Smoke, Herbs
+#0
+
+Blindsinging
+Blindsinging - Last Edited: 2027-01-01
+======================================
+Minstrels can use an instrument they cannot see if their proficiency with
+that instrument is at least 70. This passive ability does not remove the
+other requirements for performing a song.
+==See also==
+Minstrel, Instrument, Play
+#0
+
 Blood
 Blood - Last Edited: 2027-01-01
 ===============================
@@ -24422,6 +24615,19 @@ bonus experience on kills. The second is bloodlust, a damage bonus that counts
 only against mobs.
 ==See also==
 Experience
+#0
+
+Blue Haze
+Blue Haze - Last Edited: 2027-01-01
+===================================
+Syntax: smoke <herb> <pipe>
+
+Blue Haze is a smoking herb. It can grant temporary hit points and hitroll
+when an existing Vitality spell does not block those benefits. It removes
+ordinary Slow, but not Slow supplied by Ocularius. Black Kush reduces the
+duration of a new dose.
+==See also==
+Smoke, Herbs, Vitality
 #0
 
 Boon
@@ -24439,6 +24645,73 @@ name by one, up to 100.
 Example: boon shop stats str
 ==See also==
 Epic, Experience
+#0
+
+Burrow
+Burrow - Last Edited: 2027-01-01
+================================
+Syntax: innate burrow
+
+Halflings have Burrow from level 1. The user drops flat to the ground and
+becomes hidden. It cannot be used while already hidden and needs time to
+recover before another use. It hides the user without moving to another
+room.
+==See also==
+Halfling, Hide, Innate
+#0
+
+Calming
+Calming - Last Edited: 2027-01-01
+=================================
+Monks have Calming from level 1. This passive ability can make aggressive
+creatures less likely to choose the Monk as a victim. It does not guarantee
+safe passage.
+==See also==
+Monk, Charisma, Innate
+#0
+
+Cheater
+Cheater - Last Edited: 2027-01-01
+=================================
+Syntax: cheater
+
+Cheater displays the published record of cheating punishments, when a record
+has been published.
+==See also==
+Rules, Policies
+#0
+
+Combat Pulse
+Combat Pulse - Last Edited: 2027-01-01
+======================================
+Combat pulse is the interval used for melee rounds. A shorter interval means
+faster rounds. It is distinct from the timing used for spellcasting.
+==See also==
+Pulse, Haste
+#0
+
+Conjure
+Conjure - Last Edited: 2027-01-01
+=================================
+Syntax: conjure [stat|summon|remove] <number>
+
+Summoners of level 21 or higher can list the beings in their own book with
+conjure. Use conjure stat <number> to inspect an entry, conjure summon
+<number> to call it, or conjure remove <number> to remove it from the book.
+Conjuring is blocked in safe rooms.
+After a conjuration there is a wait of about a minute before the next one. The
+score screen shows the timer.
+==See also==
+Summoner, Summoner Skills
+#0
+
+Construction points
+Construction points - Last Edited: 2027-01-01
+=============================================
+A guild earns 1 construction point for every 100 prestige points they earn.
+Construction points are used for building and upgrading guildhalls.
+==See also==
+Guild, Guildhall, Construct
 #0
 
 Consume
@@ -24485,6 +24758,111 @@ You cannot take cover indoors, while flying or while riding.
 Hide, Fly
 #0
 
+Critical hit
+Critical hit - Last Edited: 2027-01-01
+======================================
+A critical hit is an attack that has been timed perfectly or aimed so well as
+to cause significantly more damage than normal.  The amount of your hits which
+are critical will be dependent upon a few factors such as critical rating,
+weapon skill and luck.
+==See also==
+Critical attack, Attributes
+#0
+
+Darkfall
+Darkfall - Last Edited: 2027-01-01
+==================================
+Darkfall Forest has a teacher for Epic Agility. Epic training still requires
+the appropriate eligibility and payment.
+==See also==
+Epic Agility, Epic skills
+#0
+
+Dauntless
+Dauntless - Last Edited: 2027-01-01
+===================================
+Barbarians gain Dauntless at level 41. This passive ability grants
+protection against fear effects that respect fear immunity.
+==See also==
+Barbarian, Innate
+#0
+
+Dayblind
+Dayblind - Last Edited: 2027-01-01
+==================================
+Planetbound Illithids have Dayblind from level 1. This passive restriction
+hampers sight in bright conditions. Infravision can reveal red shapes when
+ordinary sight fails. Twilight conditions or a Globe of Darkness suppress
+the restriction.
+==See also==
+Planetbound Illithid, Infravision, Globe of Darkness
+#0
+
+Deaths Door
+Deaths Door - Last Edited: 2027-01-01
+=====================================
+Syntax: deathsdoor door
+
+Deaths Door is available to characters who have earned the Tough Guy
+achievement. It invokes Corpse Portal and has a recovery period before it
+can be used again. The command requires level 25.
+==See also==
+Corpse Portal, Achievements
+#0
+
+Deceptive flee
+Deceptive flee - Last Edited: 2027-01-01
+========================================
+This ability masks the player's exit from a room. Anyone watching will see the
+user leaving in multiple directions, thus making pursuit much harder. This
+masking confounds the observer.
+==See also==
+Magician
+#0
+
+Defiler
+Defiler - Last Edited: 2027-01-01
+=================================
+A Defiler is a multi-class Reaver/Sorcerer.
+#0
+
+Deforest
+Deforest - Last Edited: 2027-01-01
+==================================
+Syntax: deforest
+
+Deforest restores expended spell slots for Blighters. It shows the available
+slots and begins recovery when slots are missing and recovery is not already
+scheduled. It does not select a named spell to memorize.
+==See also==
+Blighter, Blighter Skills, Cast
+#0
+
+Deramuth
+Deramuth - Last Edited: 2027-01-01
+==================================
+Deramuth is a passenger ferry stop. Inspect the ticket contraption at the
+dock to see the destinations and current service status before boarding.
+==See also==
+Ferry
+#0
+
+Desecrator
+Desecrator - Last Edited: 2027-01-01
+====================================
+A Desecrator is a multi-class Blighter/Shaman.
+#0
+
+Detect Subversion
+Detect Subversion - Last Edited: 2027-01-01
+===========================================
+Bounty Hunters gain Detect Subversion at level 30. This passive ability
+reveals signs of illusion, disguise and shapechanging when looking at
+creatures. It needs no activation command.
+==See also==
+Bounty Hunter, Disguise, Innate
+#0
+
 Dice
 Dice - Last Edited: 2027-01-01
 ==============================
@@ -24506,6 +24884,13 @@ dismissed.
 A Bard can dismiss only the creatures called by song.
 ==See also==
 Pets, Order
+#0
+
+Divine force
+Divine force - Last Edited: 2027-01-01
+======================================
+The Avenger calls forth a surge of divine power to surge through him allowing
+for a short duration of increased damage per attack.
 #0
 
 Divineclaim
@@ -24613,6 +24998,42 @@ None.
 9th Circle: pactum serpentis
 #0
 
+Drain
+Drain - Last Edited: 2027-01-01
+===============================
+Syntax: drain <victim>
+
+An Illithid feeds on a helpless victim in the room. If the feeding completes
+while the victim remains present, the victim dies and the Illithid's mana is
+restored. Feeding also eases hunger and thirst.
+==See also==
+Illithid, Absorbe
+#0
+
+Drain Life
+Drain Life - Last Edited: 2027-01-01
+====================================
+Syntax: innate drain life <victim>
+
+Anti-Paladins gain Drain Life at level 36. A dark beam drains life from a
+victim in the same room and restores the user's hit points. It ends when
+enough life has been drained, either participant leaves the room, the victim
+has too little life remaining, or the user cannot absorb more. Only one
+drain can be maintained at a time.
+==See also==
+Anti-Paladin, Innate
+#0
+
+Dual Wielding Master
+Dual Wielding Master - Last Edited: 2027-01-01
+==============================================
+Rangers gain Dual Wielding Master at level 41. This passive ability adds
+hitroll while both the primary and secondary weapon slots are occupied. The
+bonus increases with level.
+==See also==
+Ranger, Dual Wield, Innate
+#0
+
 Earth Reaver
 Earth Reaver - Last Edited: 2027-01-01
 ======================================
@@ -24636,6 +25057,16 @@ Reaver
 10th Circle: acidimmolate
 11th Circle: girilals granite hammer
 12th Circle: ileshs smashing fury
+#0
+
+Eladrin
+Eladrin - Last Edited: 2027-01-01
+=================================
+Theurgist ascension changes the character into an Eladrin. Eladrin have
+ultravision, magic resistance, eyeless sight and protection from cold from
+level 1. Spell Absorb is gained at level 21 and Undead Fealty at level 30.
+==See also==
+Theurgist, Ultravision, Innate
 #0
 
 Empty
@@ -24663,6 +25094,61 @@ Artifacts, store bought items, soulbound items, food, potions, keys, wands and
 treasure cannot be used, and neither can items with powerful magical effects.
 ==See also==
 Salvage, Refine, Craft
+#0
+
+Entrapment
+Entrapment - Last Edited: 2027-01-01
+====================================
+Mercenaries gain Entrapment at level 45. This passive ability can prevent an
+opponent from fleeing by grabbing them and throwing them back into the
+fight. The Mercenary must be standing and able to act. Level and Grappler
+Combat proficiency affect the chance.
+==See also==
+Mercenary, Flee, Innate
+#0
+
+Epic Bonus
+Epic Bonus - Last Edited: 2027-01-01
+====================================
+Epic points are found from either finding and touching the many runestones and
+monoliths hidden about the land within zones, or by tasting the blood of your
+enemies.
+
+When you gain Epic Points, you are also able to receive a bonus in addition to
+the points themselves. You can choose from Cargo, Shop, Experience, Epics,
+Health, Moves or None as categories to receive your bonus. Each of these
+categories has its own limitation on a maximum. Conversely, if you do not gain
+any epics for a period of time, your Epic Bonus will gradually reduce itself
+back down to 0. Your current bonus is shown under the SCORE screen for your
+character. To select where you want your bonus to be applied, type 'Epic Bonus
+Category'
+**Warning: When you change your epic bonus, your timer and bonus are reset to
+0% Please be aware your timer has been reset to now.
+
+The maximum limits for each Epic Bonus Category are shown below:
+none (MAX:   0%) - No Epic Bonus
+cargo (Max:  40%) - Cargo Discount
+shop (Max:  60%) - Shop Discount
+exp (Max:  80%) - Experience Bonus
+epic (Max:  60%) - Epic Points Bonus
+health (Max:  80 health regeneration units) - Health Regen Bonus
+moves (Max: 100%) - Movement Regen Bonus
+==See also==
+Epic, Runestone
+#0
+
+Epic Bonus Shop
+Epic Bonus Shop - Last Edited: 2027-01-01
+=========================================
+Syntax: epic bonus shop
+
+The Shop Discount epic bonus reduces eligible shop purchase prices. Use epic
+bonus shop to select it, then earn qualifying epics to build the benefit.
+Selecting a bonus resets its earning start time, even when selecting the
+same bonus again. Use epic bonus to view the current benefit and available
+choices.
+==See also==
+Epic, Shops
 #0
 
 Epic skill cost
@@ -24728,6 +25214,43 @@ cost of your next step.
 Epic skills, Epic
 #0
 
+Expkkk
+Expkkk - Last Edited: 2027-01-01
+================================
+Syntax: expkkk
+
+Expkkk displays current experience, the experience table requirement for the
+next level, the amount remaining and the percentage reached. It is an
+information display and does not award experience or bypass advancement
+requirements.
+==See also==
+Experience, Score
+#0
+
+Eyeless
+Eyeless - Last Edited: 2027-01-01
+=================================
+Eyeless is a passive ability that allows sight without ordinary eyes and
+prevents ordinary blindness. Avengers and Dreadlords have it, as do several
+races.
+==See also==
+Avenger, Dreadlord, Innate
+#0
+
+Ferry
+Ferry - Last Edited: 2027-01-01
+===============================
+Syntax: look contraption
+
+Passenger ferries follow fixed routes between their stops. At a dock, look
+contraption shows the route, boarding status or expected arrival and ticket
+price. Buy a ticket and keep it throughout the journey. Use enter <ferry> to
+board, look out to inspect the surroundings, and disembark to leave when
+permitted.
+==See also==
+Ships, Look
+#0
+
 Fish
 Fish - Last Edited: 2027-01-01
 ==============================
@@ -24736,6 +25259,28 @@ Casts your line. You need the fishing skill, a fishing pole in hand and water
 in the room. You must be standing. A higher skill shortens the wait.
 ==See also==
 Fishing, Fishing pole
+#0
+
+Focus
+Focus - Last Edited: 2027-01-01
+===============================
+Syntax: focus
+
+Shadow Beasts use Focus to view their spell slots and begin recovering spent
+slots. It does not select a named spell to memorize.
+==See also==
+Shadow Beast, Spell Slots
+#0
+
+Forest Sight
+Forest Sight - Last Edited: 2027-01-01
+======================================
+Forest Sight is a passive ability that prevents forest terrain from imposing
+its usual short map-view limit. Firbolgs have it from level 1, Grey Elves
+and Wood Elves from level 11, and Druids and Blighters from level 1. Other
+restrictions on vision still apply.
+==See also==
+Firbolg, Druid, Map
 #0
 
 Fraglist
@@ -24750,6 +25295,27 @@ Example: fraglist evil
 Frag
 #0
 
+Frightening Presence
+Frightening Presence - Last Edited: 2027-01-01
+==============================================
+Shadowlords gain Frightening Presence at level 46. This passive aura may
+frighten an additional attacker into fleeing. It does not frighten the
+opponent whom the Shadowlord is directly fighting, and normal fear defenses
+still apply.
+==See also==
+Shadowlord, Dreadlord, Innate
+#0
+
+Gamblers luck
+Gamblers luck - Last Edited: 2027-01-01
+=======================================
+Gamblers luck allows the Halfling to take advantage of their experience with
+luck throughout their everyday activities.  It is rumored they are also able
+to benefit from spilling the blood of their enemies.
+==See also==
+Halfling, Innate, Luck
+#0
+
 Gather
 Gather - Last Edited: 2027-01-01
 ================================
@@ -24760,6 +25326,109 @@ With no argument it takes those on the ground. Name a corpse to take those
 inside it. Arrows shot by others are left alone.
 ==See also==
 Archery, Fire
+#0
+
+Geomancer
+Geomancer - Last Edited: 2027-01-01
+===================================
+A Geomancer is a multi-class Ethermancer/Shaman.
+#0
+
+Giant Avoidance
+Giant Avoidance - Last Edited: 2027-01-01
+=========================================
+Mountain Dwarves have Giant Avoidance from level 1. This passive ability
+improves their dodge reckoning against trolls, ogres and giants. It does not
+guarantee a dodge.
+==See also==
+Mountain dwarf, Dodge, Innate
+#0
+
+GMCP
+GMCP - Last Edited: 2027-01-01
+==============================
+GMCP sends structured game information to a compatible client. The client
+negotiates support for it automatically. Use protocol to check whether GMCP
+is in use for the current connection.
+==See also==
+Protocol, Toggle
+#0
+
+Gootwiet
+Gootwiet - Last Edited: 2027-01-01
+==================================
+Syntax: smoke gootwiet <pipe>
+
+Gootwiet is a smoking herb that can improve saving throws against paralysis,
+spells, breath and fear. These benefits are checked separately, and other
+herb effects can prevent the matching saving benefit. It also improves
+agility and dexterity.
+==See also==
+Smoke, Herbs
+#0
+
+Guardians Bulwark
+Guardians Bulwark - Last Edited: 2027-01-01
+===========================================
+Guardians gain Bulwark at level 41. This passive ability reduces melee
+damage while a shield is worn.
+==See also==
+Guardian, Warrior, Innate
+#0
+
+Guildhall command
+Guildhall command - Last Edited: 2027-01-01
+===========================================
+A guild leader can use the 'guildhall' command while in their guildhall to
+check the status of the guildhall and its golems.
+==See also==
+Guildhall
+#0
+
+Gypsy
+Gypsy - Last Edited: 2027-01-01
+===============================
+A Gypsy is a multiclassed Conjurer/Bard.
+#0
+
+Haruspex
+Haruspex - Last Edited: 2027-01-01
+==================================
+A Haruspex is a multiclassed Summoner / Shaman. They can conjure, but can not
+summon multi-classed pets.
+#0
+
+Herbs
+Herbs - Last Edited: 2027-01-01
+===============================
+Syntax: smoke <herb> <pipe>
+
+Smoking herbs grants temporary benefits. The available herb types include
+Medicus, Ocularius, Blue Haze, Black Kush and Gootwiet. Each herb has its
+own effects. A suitable pipe and the herb are required; smoking is
+restricted by conditions such as weather and rooms where magic cannot work.
+==See also==
+Smoke, Medicus, Gootwiet
+#0
+
+Holy Combat
+Holy Combat - Last Edited: 2027-01-01
+=====================================
+Holy Combat is an innate skill that allows a Paladin the chance to gain a
+healing hand from his deity.  Paladins are holy warriors, purely dedicated to
+their gods and to bringing good to the world.  Through the use of their chosen
+weapon, the 2-handed sword, they fight evil beings throughout Duris. The
+strength of the healing blessings improves with the Paladin's level.
+==See also==
+Paladin, Paladin Skills
+#0
+
+Horse body
+Horse body - Last Edited: 2027-01-01
+====================================
+Horse body grants the Horse special abilities related to having a horse body.
+Some benefits include being able to be mounted by another player.  Also
+takedowns only work when the aggressor is a size larger.
 #0
 
 Ice Reaver
@@ -24804,6 +25473,121 @@ None.
 None.
 #0
 
+Intercept
+Intercept - Last Edited: 2027-01-01
+===================================
+Bounty Hunters gain Intercept at level 31. This passive defense can stop a
+melee strike from an opponent attacking them. It requires standing ready to
+defend, depends on luck, and cannot catch the same attacker again while the
+previous hold remains.
+==See also==
+Mercenary, Innate
+#0
+
+Ironhold Grudge
+Ironhold Grudge - Last Edited: 2027-01-01
+=========================================
+The Ironhold Grudge is a passenger ferry between Deramuth Port and
+Venan'Trut. Inspect the ticket contraption at the dock for its status and
+fare.
+==See also==
+Ferry, Deramuth
+#0
+
+Jchat
+Jchat - Last Edited: 2027-01-01
+===============================
+Syntax: jchat <message>
+
+Jchat carries general conversation to players on the same racewar side
+who have the channel enabled. Use toggle jchat to switch it off or on.
+Silence can prevent speaking on the channel.
+==See also==
+Nchat, Toggle, Racewars
+#0
+
+Lantan Scientific Tools
+Lantan Scientific Tools - Last Edited: 2027-01-01
+=================================================
+Syntax: salvage <item>
+
+A carried set of Lantan Scientific Tools is consumed during salvage. It
+improves recipe discovery and protects against destruction from a failed
+Salvage skill roll. It does not make an ineligible item salvageable or
+guarantee a recipe.
+==See also==
+Salvage, Craft, Forge
+#0
+
+Leap
+Leap - Last Edited: 2027-01-01
+==============================
+Thri-Kreen and Harpies can sometimes avoid an attack by leaping or moving
+clear of it. This passive defense requires standing and is prevented by a
+gaze effect. Agility, carried load and relative level affect its chance.
+==See also==
+Thri-Kreen, Harpy, Innate
+#0
+
+Lifeleak
+Lifeleak - Last Edited: 2027-01-01
+==================================
+Lifeleak is a poison that removes 10 hit points per pulse, stopping at 1 hit
+point. Its pulses are normally 20 seconds apart; Slow Poison increases that
+interval to 60 seconds. It can wear off after a pulse.
+==See also==
+Remove Poison, Slow Poison, Mixpoison
+#0
+
+Longsword Mastery
+Longsword Mastery - Last Edited: 2027-01-01
+===========================================
+Grey Elves, Wood Elves, Drow Elves and Half-Elves gain this passive ability
+at level 11. It improves hitroll and damroll while a longsword is in the
+primary weapon slot. The innate list calls it longsword master.
+==See also==
+Grey Elf, Drow Elf, Innate
+#0
+
+Magespray
+Magespray - Last Edited: 2027-01-01
+===================================
+Magespray is a magical effect on random equipment that can release Color
+Spray. It is not a separate spell to learn or a command to activate.
+==See also==
+Color Spray, Equipment
+#0
+
+Magic Vulnerability
+Magic Vulnerability - Last Edited: 2027-01-01
+=============================================
+Ogres and Firbolgs have Magic Vulnerability from level 1. This passive
+drawback increases the spell damage they take.
+==See also==
+Ogre, Firbolg, Innate
+#0
+
+Magical Essence
+Magical Essence - Last Edited: 2027-01-01
+=========================================
+Magical equipment recipes require a magical essence in addition to their
+listed materials and other discipline supplies. Examine a recipe or use
+craft info <number> or forge info <number> to inspect the required supplies
+before making the item.
+==See also==
+Craft, Forge, Salvage
+#0
+
+Magical Reduction
+Magical Reduction - Last Edited: 2027-01-01
+===========================================
+Mountain Dwarves and Duergar gain Magical Reduction at level 1. This passive
+ability reduces non-elemental magical damage by 20 percent. It is separate
+from resistance to elemental damage.
+==See also==
+Mountain dwarf, Duergar Dwarf, Innate
+#0
+
 Mail
 Mail - Last Edited: 2027-01-01
 ==============================
@@ -24815,6 +25599,18 @@ or type /h for help.
 You must be level 2 to send mail, and each letter costs 1 gold and 5 silver.
 ==See also==
 Say
+#0
+
+Make
+Make - Last Edited: 2027-01-01
+==============================
+Syntax: make lock <container or door>
+
+Make fits locks and fashions keys using the appropriate supplies. Making a
+lock requires a lock template and a suitable container or door. Making a key
+requires a blank key and a held lock pick. Not every target can be worked.
+==See also==
+Pick Lock, Open
 #0
 
 Mapglyphs
@@ -24830,6 +25626,31 @@ terrain.
 'mapglyphs ascii' returns the whole map to its plain symbols.
 ==See also==
 Map, Toggle
+#0
+
+Material List
+Material List - Last Edited: 2027-01-01
+=======================================
+Salvage produces materials used in crafting and forging. Examples include
+cloth, bark, softwood, hardwood, crystal, bone, stone, hide, leather, iron
+and steel. Different qualities of a material are distinct supplies.
+
+Use craft info <number> or forge info <number> to see the materials required
+by a known recipe. Examine a recipe scroll to read its supplies.
+==See also==
+Salvage, Craft, Forge
+#0
+
+Medicus
+Medicus - Last Edited: 2027-01-01
+=================================
+Syntax: smoke medicus <pipe>
+
+Medicus is a pipe herb that increases hit-point regeneration. Its benefit
+does not stack with Regenerate, Regeneration, Accelerated Healing or another
+Medicus effect.
+==See also==
+Smoke, Regenerate, Regeneration
 #0
 
 Medium
@@ -24850,6 +25671,29 @@ None.
 ==Spells==
 4th Circle: return soul
 9th Circle: create golem, taint
+#0
+
+Melee combat
+Melee combat - Last Edited: 2027-01-01
+======================================
+Melee combat is close combat where physical weapons are used in an attempt to
+defeat an opponent.  Fists, swords, maces, clubs and spears are all considered
+melee weapons.  Melee fighting skills are important to Fighter classes and
+less important, though still necessary to all other classes.
+
+Players can type: offensive off
+This makes your character not attack at all!!!
+==See also==
+Warrior, Mercenary, Berserker, Paladin, Anti-Paladin, Ranger, Rogue, Monk
+#0
+
+Melee Mastery
+Melee Mastery - Last Edited: 2027-01-01
+=======================================
+Swordsmen have Melee Mastery as a passive ability. It increases the damage
+of their melee attacks. It does not require an activation command.
+==See also==
+Swordsman, Warrior, Innate
 #0
 
 Mentalist
@@ -24875,6 +25719,63 @@ None.
 10th Circle: elemental aura
 #0
 
+Minotaurs rage
+Minotaurs rage - Last Edited: 2027-01-01
+========================================
+This is an innate skill which triggers during combat. The rage and fury of the
+Minotaur will come out when attacking their foe, granting them increased
+combat speed and casting speed. The chance and frequency are dependent upon
+class type, magic users having a more frequent chance for the ability to
+happen, and high melee attack classes having a lower frequency.
+#0
+
+More
+More - Last Edited: 2027-01-01
+==============================
+Syntax: more <command>
+
+More runs a command with paging enabled for that use, even when paging is
+normally switched off. Long output can then pause at screen boundaries. It
+does not change the normal paging preference.
+==See also==
+Paging, Toggle
+#0
+
+Moveleak
+Moveleak - Last Edited: 2027-01-01
+==================================
+Moveleak is a poison that removes 10 movement points per pulse, stopping at
+zero. Its pulses are normally 10 seconds apart; Slow Poison increases that
+interval to 30 seconds. It can wear off after a pulse.
+==See also==
+Remove Poison, Slow Poison, Mixpoison
+#0
+
+Namechange
+Namechange - Last Edited: 2027-01-01
+====================================
+Syntax: ask <merchant> rename <newname>
+
+A renaming merchant can change a character's name for a fee. Ask the
+merchant to rename the character to the desired new name. The merchant must
+be able to see the character, and the new name must pass the normal naming
+checks.
+==See also==
+Names
+#0
+
+Named Equipment Sets
+Named Equipment Sets - Last Edited: 2027-01-01
+==============================================
+Matching named equipment can grant set benefits, including special spells.
+Wear the matching pieces to receive the available benefits. Use namedreport
+to see the listed zones, their spells and the number of pieces required. Set
+identity is stored on the equipment; matching words in item names alone do
+not establish a set.
+==See also==
+Namedreport, Equipment
+#0
+
 Namedreport
 Namedreport - Last Edited: 2027-01-01
 =====================================
@@ -24885,6 +25786,15 @@ the level at which the spell is cast.
 Sets from zones not on the list still grant hitpoints.
 ==See also==
 Random equipment
+#0
+
+Natural Movement
+Natural Movement - Last Edited: 2027-01-01
+==========================================
+Huntsmen gain Natural Movement at level 46. This passive ability grants Pass
+Without Trace without an activation command.
+==See also==
+Huntsman, Pass without trace, Innate
 #0
 
 Naturalist
@@ -24920,6 +25830,19 @@ neutral.
 Racewars
 #0
 
+Ocularius
+Ocularius - Last Edited: 2027-01-01
+===================================
+Syntax: smoke <herb> <pipe>
+
+Ocularius is a smoking herb that grants sense life, infravision and a sense
+of holiness. Good characters detect evil, evil characters detect good, and
+others detect both. It also slows the smoker and removes Haste. Another dose
+has no benefit while the effect remains.
+==See also==
+Smoke, Herbs, Infravision
+#0
+
 Offensive
 Offensive - Last Edited: 2027-01-01
 ===================================
@@ -24929,6 +25852,113 @@ Syntax: offensive
 without doing harm. Type 'offensive' alone to fight normally again.
 ==See also==
 Kill, Flee
+#0
+
+Offer
+Offer - Last Edited: 2027-01-01
+===============================
+Syntax: offer <amount> <coin type>
+
+At a blackjack table, Offer places a wager and begins a game. Specify the
+amount and coin type. The wager is refused when a game is already in
+progress or the amount cannot be paid.
+==See also==
+Coins, Commands
+#0
+
+Ophidian Eyes
+Ophidian Eyes - Last Edited: 2027-01-01
+=======================================
+Dragoons gain Ophidian Eyes at level 1. This passive ability grants heat
+vision, adds farsight above level 40, and reveals invisible creatures above
+level 45. Dragon Lancers detect good and evil; Dragon Priests detect magic
+and illusions; Dragon Hunters sense life.
+==See also==
+Dragoon, Infravision, Innate
+#0
+
+Outpost
+Outpost - Last Edited: 2027-01-01
+=================================
+Syntax: outpost [help]
+
+Outposts are guild fortifications. The outpost command lists them; outpost
+help lists the available options. Guild leaders with construction permission
+can manage their guild's outposts, including repairs and relinquishing
+ownership.
+==See also==
+Guildhall, Construct
+#0
+
+Paper
+Paper - Last Edited: 2027-01-01
+===============================
+Paper is used to write on.  You must have a quill or other writing utensil in
+hand and the paper in your inventory.  Then type write <paper name> to begin
+your message. You can see the help while writing your message by typing '/h'
+on a line by itself. You can see what you've written without saving, by typing
+'/l' on a line by itself. To abort your message, type '/a' on a line by
+itself. Other commands are available too, and are listed when you '/h' for
+help.
+==See also==
+WRITE
+#0
+
+Peruse
+Peruse - Last Edited: 2027-01-01
+================================
+Syntax: peruse <item>
+
+At a shop, Peruse asks the shopkeeper to identify an item from the shop's
+wares for a fee before purchase.
+==See also==
+Shops, Identify
+#0
+
+Phantasmal Form
+Phantasmal Form - Last Edited: 2027-01-01
+=========================================
+Syntax: innate phantasmal form
+
+Phantoms gain Phantasmal Form at level 20. It makes the user invisible and
+able to pass through closed doors for a time. Use it again to end the form
+early. It must recover before another activation. The form can also increase
+vulnerability to elemental spell damage.
+==See also==
+Phantom, Innate
+#0
+
+Pipes
+Pipes - Last Edited: 2027-01-01
+===============================
+There are currently five methods by which herbs can be smoked on Duris, each
+of varying efficacy and with their own hardiness.  One can use rolling papers,
+a chillum, a pipe, a hookah, or a nose pipe to smoke with.
+
+Rolling papers are one use items, made from very primitive paper that does a
+poor job containing the smoke.  A chillum is a small, straight pipe that draws
+the smoke into a chamber made by the user's hands and then into the lungs.  A
+hookah is a pipe that draws the smoke through water, cooling and filtering out
+impurities.  A nose pipe is a special type of pipe that has a forked end which
+is inserted into the user's nostrils, instead of the mouth like the other
+methods of delivery.
+
+Different pipes have different levels of robustness, but all will eventually
+fall victim to heat damage to the point of uselessness.
+==See also==
+Herbs, Smoke
+#0
+
+Planes
+Planes - Last Edited: 2027-01-01
+================================
+The world includes the Prime, Astral and Ethereal planes and the elemental
+planes of Air, Earth, Fire and Water. Gate, Nether Gate and Plane Shift
+provide different ways to travel between planes, each with its own
+restrictions. Consult the individual travel spell before attempting a
+crossing.
+==See also==
+Plane Shift, Gate, Nether Gate
 #0
 
 Poll
@@ -24955,6 +25985,28 @@ little prestige are not shown.
 Guild, Alliance
 #0
 
+Project Image
+Project Image - Last Edited: 2027-01-01
+=======================================
+Syntax: innate project image [direction]
+
+Shadow Beasts have Project Image. It makes an illusory image of the user in
+the room. An optional direction sends the image walking that way. Creating
+the image causes a short action delay.
+==See also==
+Shadow Beast, Illusionist, Innate
+#0
+
+Projects
+Projects - Last Edited: 2027-01-01
+==================================
+Syntax: projects
+
+Projects displays the current published project list. The list may be empty.
+==See also==
+News
+#0
+
 Protocol
 Protocol - Last Edited: 2027-01-01
 ==================================
@@ -24963,6 +26015,137 @@ Shows how you are connected to the game: the type of connection, and whether
 compression (MCCP) and GMCP are in use.
 ==See also==
 Toggle
+#0
+
+Pulse
+Pulse - Last Edited: 2027-01-01
+===============================
+A pulse is a step of the game clock. The normal clock runs at four pulses
+per second. Combat rounds and spellcasting use different pulse intervals, so
+a pulse is not itself a combat round.
+==See also==
+Combat Pulse, Cast
+#0
+
+Quick Thinker
+Quick Thinker - Last Edited: 2027-01-01
+=======================================
+Halflings gain Quick Thinker at level 1 and Half-Elves at level 30. This
+passive ability gives another chance to resist a spell after an ordinary
+failed spell save, and can also help Intelligence and Power saves succeed.
+==See also==
+Halfling, Half-Elf, Innate
+#0
+
+Raidable
+Raidable - Last Edited: 2027-01-01
+==================================
+Players are expected to be raidable leaving a hometown or guildhall. Please
+use the 'raid' command to ensure you are raidable. The number of equipment
+pieces required to be raidable is proportional to the level of your character.
+
+If you are not raidable, your character cannot use any of the transportation
+spells in the game. You will be unable to enter an etherportal. You will be
+unable to plane shift. Etc...
+
+Being raidable by definition means you are wearing the best equipment
+possible. This means that you will be wearing the best set possible,
+regardless of situation. Ultimately, the determination of whether or not you
+are raidable comes down to the Staff's interpretation of the situation and
+available equipment for that character.
+
+Play the game as intended, wear your best gear at all times.
+==See also==
+Raid, Rules
+#0
+
+Random Equipment Drops
+Random Equipment Drops - Last Edited: 2027-01-01
+================================================
+Chances:
+The figures below describe the base calculation, not the final drop rate.
+After bonuses, the chance is multiplied by 15% for equipment or 8% for
+crafting materials, and then adjusted for difficulty. There is also a random
+adjustment of -5 to +5, a bonus for characters below level 26, and an elite
+bonus. Eligible neutral characters have a separate 1-in-10 success check
+before that calculation.
+
+No drop is possible from a mob with no experience, a shopkeeper, or in a guild
+room. A mob more than 10 levels below the killer cannot drop these items. In
+town, mobs above level 25 cannot drop them.
+
+Base calculation:
+Start with a 50% chance for even levels and 100 luck.
+To start with a 100% chance with equal levels, you need 300 luck.
+To start with a 100% chance with 100 luck, you need a level multiplier of 3.0.
+Due to the multiplier not being a straight division at lower levels:
+For a level 1 character, the mob level must be greater than or equal to 11.
+For a level 2 character, the mob level must be greater than or equal to 15.
+For a level 3 character, the mob level must be greater than or equal to 19.
+For a level 4 character, the mob level must be greater than or equal to 22.
+For a level 5 character, the mob level must be greater than or equal to 23.
+For a level 6 character, the mob level must be greater than or equal to 26.
+For a level 7 character, the mob level must be greater than or equal to 28.
+For a level 8 character, the mob level must be greater than or equal to 31.
+For a level 9 character, the mob level must be greater than or equal to 33.
+For a level 10 character, the mob level must be greater than or equal to 35.
+For a level 11 character, the mob level must be greater than or equal to 38.
+For a level 12 character, the mob level must be greater than or equal to 40.
+For a level 13 character, the mob level must be greater than or equal to 42.
+For a level 14 character, the mob level must be greater than or equal to 44.
+For a character level 15 or greater, the mob level must be greater than
+or equal to 3 times the level of the character (ie character level 15 means
+mob level 15 * 3 = 45).  This means that there is a cap of 100% for a level 20
+character killing a level 60/61/62 mob.
+Low level characters do get an additional bonus to random drop chance.
+Elite mobs also grant an additional bonus to the chance.
+Hardcore characters get a bonus as well.
+The chance to get a piece of equipment can differ from the chance to get a
+crafting item.
+Quality:
+The quality is based on the average level between the mob killed and the
+character.
+This determines the material type, which greatly affects the quality of an
+item (a wooden sword is no match to an adamantium sword).
+Named random items are of greater quality than their unnamed counterparts.
+The chance of getting a named item is based on the character's luck level and
+the mob's level.
+You will receive a special message that you got a named random item, if you
+are a (Newbie).
+Named random items give effects such as detect invisibility or protection from
+fire.
+The number of these effects increases with the difficulty of the zone the
+character is in, as well as real life luck.
+There is also a chance that random items will increase a character's
+statistics.
+These include hitroll, damroll, strength, max wisdom, etc.
+#0
+
+Rapier and Dirk
+Rapier and Dirk - Last Edited: 2027-01-01
+=========================================
+This passive ability belongs to Swashbucklers, Mercenaries and Thieves. It
+requires a sword in the primary hand and a dirk in the secondary hand. While
+the weapon combination applies, it improves physical offense and defense and
+may turn a parry into a counterattack. Dragons cannot be counterattacked
+this way.
+==See also==
+Swashbuckler, Mercenary, Parry
+#0
+
+Recipe
+Recipe - Last Edited: 2027-01-01
+================================
+Recipes are items that can randomly drop from using the salvage command or
+from killing a mob.
+
+These items are used by those with either the craft or forge skill, depending
+on the item type.
+
+Once a recipe is recited, the recipe is consumed, copied into the tome of
+craftsmanship of the owner.
+==See also==
+Tradeskills, Craft, Forge, Material List, SALVAGE, Recite
 #0
 
 Refine
@@ -25006,6 +26189,25 @@ Tells the room your present and maximum hitpoints and movement points.
 Psionicists and Mindflayers also report mana. Name a player to tell only them.
 ==See also==
 Score, Say
+#0
+
+Requiem
+Requiem - Last Edited: 2027-01-01
+=================================
+Requiem is the Theurgist version of Mummify.
+
+See help Mummify
+#0
+
+Return
+Return - Last Edited: 2027-01-01
+================================
+Syntax: return
+
+Return ends Wraithform and restores the character's usual form. A character
+using Shapechange returns with shape me instead.
+==See also==
+Wraithform, Shapechange
 #0
 
 Rogue Assassin
@@ -25088,6 +26290,28 @@ None.
 10th Circle: magma burst
 #0
 
+Sacrilegious Power
+Sacrilegious Power - Last Edited: 2027-01-01
+============================================
+Vampires gain Sacrilegious Power at level 46. This passive ability reduces
+holy spell damage received by the undead. Its protection improves at levels
+51 and 56.
+==See also==
+Vampire, Innate
+#0
+
+Salvation
+Salvation - Last Edited: 2027-01-01
+===================================
+Syntax: salvation
+
+Salvation is available after earning the healing achievement. It restores
+between 100 and 200 hit points to the user, up to the normal maximum. It has
+a recovery period before another use.
+==See also==
+Achievements, Heal
+#0
+
 Scourge
 Scourge - Last Edited: 2027-01-01
 =================================
@@ -25108,6 +26332,24 @@ None.
 8th Circle: entangle, spore cloud
 10th Circle: obscuring mist
 11th Circle: shambler
+#0
+
+Scout
+Scout - Last Edited: 2027-01-01
+===============================
+Scouts are a multiclassed combination of Ranger/Rogue.
+#0
+
+Shade Movement
+Shade Movement - Last Edited: 2027-01-01
+========================================
+Syntax: innate shade movement
+
+Shades gain Shade Movement at level 21. It hides the user and permits
+sneaking through shadows for a time. It cannot be started in full sunlight
+or while already active, and it has a recovery period.
+==See also==
+Shade, Hide, Sneak
 #0
 
 Shadow Archer
@@ -25131,6 +26373,12 @@ None.
 51st Level: cursed arrows, shadow archery
 ==Spells==
 None.
+#0
+
+Shadow Reaver
+Shadow Reaver - Last Edited: 2027-01-01
+=======================================
+A Shadow Reaver is a multiclassed Reaver/Rogue.
 #0
 
 Shadowlord
@@ -25189,6 +26437,17 @@ Weapons run out of ammunition and are reloaded at a dock.
 Ship, Ship npcs
 #0
 
+Soul Shard
+Soul Shard - Last Edited: 2027-01-01
+====================================
+Creatures above level 51 may leave an ethereal soul shard when they die.
+Elites have a greater chance; player-owned pets and conjured creatures do
+not qualify. Three carried shards can be exchanged for a greater orb of
+magic through the appropriate reward merchant.
+==See also==
+List, Buy, Equipment
+#0
+
 Soulbind
 Soulbind - Last Edited: 2027-01-01
 ==================================
@@ -25202,6 +26461,26 @@ and treasure cannot be bound.
 Frag, Artifacts
 #0
 
+Speedy
+Speedy - Last Edited: 2027-01-01
+================================
+Speedy is a passive ability that grants Haste. Air Magus Conjurers and
+Controller Summoners gain it at level 30. It needs no activation command.
+==See also==
+Haste, Air Magus, Controller
+#0
+
+Spell Absorb
+Spell Absorb - Last Edited: 2027-01-01
+======================================
+Eladrin and Liches gain Spell Absorb at level 21. This passive ability may
+absorb an incoming damaging spell and restore an expended spell slot in the
+highest available circle. It requires a spell-slot user and does not absorb
+the user's own spells or spells that bypass this defense.
+==See also==
+Eladrin, Lich, Spell Slots
+#0
+
 Spells
 Spells - Last Edited: 2027-01-01
 ================================
@@ -25213,6 +26492,130 @@ The list shows what you can learn. It does not show what you have memorized or
 prayed for.
 ==See also==
 Memorize, Scribe, Specialization
+#0
+
+Spider Body
+Spider Body - Last Edited: 2027-01-01
+=====================================
+Driders have Spider Body from level 1. This passive ability allows them to
+wear armor made for a spider abdomen. A spider-bodied character cannot ride
+a mount.
+==See also==
+Drider, Equipment, Innate
+#0
+
+Spin
+Spin - Last Edited: 2027-01-01
+==============================
+Spin is a social command used to spin around in circles.  If targeted you
+will spin around your target.  If untargeted you will spin by yourself.
+
+Syntax:  spin <target>
+==See also==
+Commands, Socials, Jump
+#0
+
+Spit
+Spit - Last Edited: 2027-01-01
+==============================
+Spit is a social command, or an Emote. Typing this command will allow you to
+Spit, using preprogrammed commands. The benefits of using these commands will
+allow you in one word to sum up a long phrase, and social commands are
+sometimes used as triggers. More often they are a nice simple command to
+express yourself. The command list is as follows.
+
+Spit = You spit over your left shoulder.
+
+Spit me/self = You drool down your front.
+
+Spit (target name) = You spit in (target name)'s face.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Squeeze
+Squeeze - Last Edited: 2027-01-01
+=================================
+Squeeze is a social command, or an Emote. Typing this command will allow you
+to Squeeze, using preprogrammed commands. The benefits of using these commands
+will allow you in one word to sum up a long phrase, and social commands are
+sometimes used as triggers. More often they are a nice simple command to
+express yourself. The command list is as follows.
+
+Squeeze = Ex-squeeze me? Baking powder?
+
+Squeeze me/self = You squeeze yourself - try to relax a little!
+
+Squeeze (target name) = You squeeze (target name)  fondly.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Squidrage
+Squidrage - Last Edited: 2027-01-01
+===================================
+Syntax: squidrage
+
+An eligible noncasting Illithid can invoke Squidrage from level 41. It
+grants psionic protections and enhancements, beginning with Adrenaline
+Control and Combat Mind; further effects depend on level. Mind Flayers and
+Psionicists cannot use this command. It must recover before another use.
+==See also==
+Illithid, Adrenaline Control, Combat Mind
+#0
+
+Squirm
+Squirm - Last Edited: 2027-01-01
+================================
+Squirm is a social command used to squirm away from people.  Squirming is
+often performed in uncomfortable situations involving other players or mobs.
+==See also==
+Socials, Commands, Mobs
+#0
+
+Stampede
+Stampede - Last Edited: 2027-01-01
+==================================
+Syntax: stampede
+
+Centaurs gain Stampede at level 21. It crashes into nearby enemies and
+can knock them prone and briefly stun them. Enemies already fighting
+are skipped. Ghosts, air elementals, efreet, elite creatures and
+phantasmal forms are immune.
+
+Stampede requires footing and a place on the front line. It cannot be
+used in a single-file room.
+==See also==
+Centaur, Innate
+#0
+
+Stare
+Stare - Last Edited: 2027-01-01
+===============================
+Stare is a social command, or an Emote. Typing this command will allow you to
+Stare at someone, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Stare = You stare at the sky.
+
+Stare me/self = You stare dreamily at yourself - enough narcissism for now.
+
+Stare (target name) = You stare dreamily at (target name), completely lost in
+his eyes...
+==See also==
+Emote, Social actions, Commands
+#0
+
+Steam
+Steam - Last Edited: 2027-01-01
+===============================
+When being really angry about something there is always good to let some
+''steam'' out. Steam is a social command and will express your feelings about
+something or someone.
+==See also==
+Socials
 #0
 
 Storm Bringer
@@ -25235,6 +26638,61 @@ None.
 11th Circle: blood to stone
 #0
 
+Storm Magi
+Storm Magi - Last Edited: 2027-01-01
+====================================
+A Storm Magi is a multiclassed Ethermancer/Sorcerer.
+#0
+
+Strangle
+Strangle - Last Edited: 2027-01-01
+==================================
+Strangle is a social command, or an Emote. Typing this command will allow you
+to strangle someone, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Strangle = Who would you like to strangle?
+
+Strangle me/self = You start strangling yourself, squeezing the last breath
+out of yourself.
+
+Strangle (target name) = You start strangling (target name), squeezing the
+life out of him.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Stretch
+Stretch - Last Edited: 2027-01-01
+=================================
+Stretch is a social command used to show others that your character is
+stretching.  Stretching is often used after long excursions or intense PvP
+action to relieve some tension.  Stretching is also good to do before you play
+Duris.
+==See also==
+Socials, Commands, Hi5
+#0
+
+Strut
+Strut - Last Edited: 2027-01-01
+===============================
+Strut is a social command, or an Emote. Typing this command will allow you to
+Strut your tush, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Strut = You strut your little tush...
+
+Strut me/self = You strut your stuff proudly, your head high in the air.
+
+Strut (target name) = You strut your stuff in front of (target name)
+==See also==
+Emote, Social actions, Commands
+#0
+
 Suicide
 Suicide - Last Edited: 2027-01-01
 =================================
@@ -25244,6 +26702,59 @@ cannot do it while asleep, bound or jailed, or shortly after player combat.
 Those who do it again and again are caged.
 ==See also==
 Death
+#0
+
+Sulk
+Sulk - Last Edited: 2027-01-01
+==============================
+Sulk is a social command, or an emote. Typing this command will allow you to
+Sulk, using preprogrammed commands. The benefits of using these commands will
+allow you in one word to sum up a long phrase, and social commands are
+sometimes used as triggers. More often they are a nice simple command to
+express yourself. The command list is as follows.
+
+Sulk = You sulk, looking for a corner to hide in.
+
+Sulk me = You hang your head low and sulk to yourself.
+
+Sulk (target name) = You sulk at (target name)
+==See also==
+Emote, Social actions, Commands
+#0
+
+Summon Host
+Summon Host - Last Edited: 2027-01-01
+=====================================
+Syntax: innate summon host
+
+Mediums gain Summon Host at level 31. It creates an embalmed, soulless
+corpse in the room. There is a recovery period before another host can be
+summoned.
+==See also==
+Medium, Theurgist, Embalm
+#0
+
+Summon Totem
+Summon Totem - Last Edited: 2027-01-01
+======================================
+Syntax: innate summon totem
+
+Goblins gain Summon Totem at level 26. It calls a spirit totem after a short
+delay. The summoned totem replaces the previous one belonging to the caller.
+==See also==
+Goblin, Totems, Innate
+#0
+
+Summon Warg
+Summon Warg - Last Edited: 2027-01-01
+=====================================
+Syntax: innate summon warg
+
+Orcs gain Summon Warg at level 16. It calls a mount after a delay. The
+caller must be outdoors or in the underworld, cannot already have a mount,
+and cannot call one from a locker. The innate must recover between uses.
+==See also==
+Orc, Mount, Innate
 #0
 
 Surname
@@ -25257,6 +26768,73 @@ leaderboard points.
 Some achievements grant further surnames.
 ==See also==
 Achievements, Title
+#0
+
+Swamp Sneak
+Swamp Sneak - Last Edited: 2027-01-01
+=====================================
+Kuo-toa gain Swamp Sneak at level 1 and Trolls at level 11. This passive
+ability conceals movement in swamp and underworld slime terrain. It also
+allows ordinary water crossings where a boat would otherwise be required.
+==See also==
+Kuo Toa, Troll, Innate
+#0
+
+Swat
+Swat - Last Edited: 2027-01-01
+==============================
+Swat is a social command usually used to show annoyance, much like how
+annoying a fly can be.  The command can be done with no target, which lets you
+swat at the air frantically.  It can also be targeted.  This is a social
+command only and does not engage a mob or another player.
+==See also==
+Socials, Commands
+#0
+
+Switch Opponent
+Switch Opponent - Last Edited: 2027-01-01
+=========================================
+Syntax:         kill/hit/murder/etc. <different opponent>
+
+This skill enables you to switch opponents mid-battle, directing your damage
+towards a new opponent. If unsuccessful you will disengage the current
+opponent and be lagged for a round or so. It is much easier to switch to a
+different opponent if your victim is incapacitated.
+==See also==
+Kill, Crowded
+#0
+
+Takedown
+Takedown - Last Edited: 2027-01-01
+==================================
+Takedowns are skills that knock an opponent off their feet.
+#0
+
+Tanking
+Tanking - Last Edited: 2027-01-01
+=================================
+Tanking is the act of serving as the person being attacked by a mob or another
+player.  A tank takes the majority of the melee damage dealt, unless of course
+the mob or player being attacked is a casting mob, in which case the tank will
+only absorb the physical damage dealt.  Tanks are often warriors, paladins,
+anti-paladins or mercenaries, but other classes can be effective tanks with
+the correct equipment.
+==See also==
+Warrior, Paladin, Anti-Paladin, Mercenary, Exp
+#0
+
+Tap
+Tap - Last Edited: 2027-01-01
+=============================
+Tap is a social command that can be used in two ways.  First, when you target
+your tap (e.g. tap <target>) you will tap him on the shoulder.  Secondly, by
+just typing tap (e.g. tap) you will tap your foot on the ground, which will
+let others know you are impatient.
+
+Tap has also been used in the past to refer to tapping specific artifacts to
+gain affects from the magical items.
+==See also==
+Emote, Social actions, Commands, Socials, ARTIFACTS
 #0
 
 Tempest Magus
@@ -25308,6 +26886,44 @@ None at present.
 7th Circle: destroy undead
 #0
 
+Thank
+Thank - Last Edited: 2027-01-01
+===============================
+Thank is a social command, or an Emote. Typing this command will allow you to
+Thank someone, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Thank = Thank you too.
+
+Thank me/self = You thank yourself since nobody else wants to!
+
+Thank (target name) = You thank (target name) heartily.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Tharnadian directions
+Tharnadian directions - Last Edited: 2027-01-01
+===============================================
+This help file is for basic directions for new players in time there will be
+help files for each home town for basic information for banking, renting and a
+low level zone or two. Tharn is also a well used town by goodie races in their
+never ending quest to kill evil scum.  The guards of Tharnadia are more
+tolerant than other places around the lands of Duris and allow humans with
+(Red Auras) to enter their city.  Quests are a great way to start learning
+Duris so go find the bartender and start your adventures.
+
+*From the INN
+*1d 1n 1e 1s 5e 2s 1w 1s :     To Bartender
+*1d 1n 1e 2n 3e 1s 2e 1n :     To Bank
+*1d 1n 2w 1n :                 To Auction
+*1d 1n 2 e  :                  To Basic shop
+==See also==
+ZONES
+#0
+
 Thaumaturge
 Thaumaturge - Last Edited: 2027-01-01
 =====================================
@@ -25327,6 +26943,399 @@ None at present.
 4th Circle: continual light
 8th Circle: holy blade
 9th Circle: call deva
+#0
+
+The planes guides
+The planes guides - Last Edited: 2027-01-01
+===========================================
+In the world of Fantasy there are many different planes of existence and
+variant realities. Duris reflects these in different areas of play.
+
+Ethereal Plane
+--------------
+
+Directions from Void in Time:
+- Pocket of Antimatter: s 2e u
+
+Directions from Pocket of Antimatter:
+- Void in Time: d 2w n
+==See also==
+ZONES
+#0
+
+Think
+Think - Last Edited: 2027-01-01
+===============================
+Think is a social command, or an Emote. Typing this command will allow you to
+put on your thinking cap, using preprogrammed commands. The benefits of using
+these commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Think = You pull out your unused thinking cap, and begin to think.
+
+Think me/self = You think about yourself.
+
+Think (target name) = You think long and hard about (targets name)
+==See also==
+Emote, Social actions, Commands
+#0
+
+Tight Quarters
+Tight Quarters - Last Edited: 2027-01-01
+========================================
+Single-file rooms restrict spellcasting. Most room-wide spells cannot be
+cast there. A spell aimed at another character requires that victim to be
+adjacent; casting on oneself is allowed by this spacing check. Individual
+spells retain their normal target restrictions.
+==See also==
+Ranks, Cast
+#0
+
+Tip
+Tip - Last Edited: 2027-01-01
+=============================
+Tip is a social command, or an Emote. Typing this command will allow you to
+tip your hat, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Tip = You tip your hat at no one in particular.
+
+Tip me/self = You tip your hat at yourself.
+
+Tip (target name) = You tip your hat to (target name).
+==See also==
+Emote, Social actions, Commands
+#0
+
+Tiptoe
+Tiptoe - Last Edited: 2027-01-01
+================================
+Tiptoe is a social command, or an Emote. Typing this command will allow you to
+tiptoe, using preprogrammed commands. The benefits of using these commands
+will allow you in one word to sum up a long phrase, and social commands are
+sometimes used as triggers. More often they are a nice simple command to
+express yourself. The command list is as follows.
+
+Tiptoe = You tiptoe quietly through the room.
+
+Tiptoe me/self = You tiptoe as quietly as possible, hoping that you might
+become invisible.
+
+Tiptoe (target name) = You tiptoe away from (target name), attempting to sneak
+away from him.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Toggle Newbie
+Toggle Newbie - Last Edited: 2027-01-01
+=======================================
+Syntax:         toggle newbie
+
+This toggle turns on and off loading newbie equipment to your inventory when
+you log in. If you have Newbie Mode toggled ON, and nothing in your inventory
+when you log in, a new set of eq will appear.
+==See also==
+TOGGLE
+#0
+
+Toggle Quest
+Toggle Quest - Last Edited: 2027-01-01
+======================================
+toggle quest allows a player of level 62 or lower to see hints as to which
+mobs have quests available. See below to distinguish the different symbols.
+
+Yellow (Q) - World (bartender) quest giver. Red (Q) - World (bartender) quest
+target. Bright blue (Q) - means they have a complete quest. Blue (Q) - means
+they have an ask quest.
+#0
+
+Tongue
+Tongue - Last Edited: 2027-01-01
+================================
+Tongue is a social command, or an Emote. Typing this command will allow you to
+stick out your tongue, using preprogrammed commands. The benefits of using
+these commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Tongue = You stick your tongue out!
+
+Tongue me/self = You try and peer at your own tongue sticking out.
+
+Tongue (target name) = You stick your tongue out at (target name).
+==See also==
+Emote, Social actions, Commands
+#0
+
+Torrhan
+Torrhan - Last Edited: 2027-01-01
+=================================
+Torrhan is a stop on a passenger ferry route. Ferry travel uses the ticket
+service at the dock.
+==See also==
+Ferry
+#0
+
+Touch
+Touch - Last Edited: 2027-01-01
+===============================
+Touch is most commonly used in zones that contain epic monoliths or stones.
+Upon completion of the zone everyone will touch the stone and receive epic
+points.  For more information about epic zones, use help epic.
+
+Touch is also a social command, or an Emote. Typing this command will allow
+you to touch someone or something, using preprogrammed commands. The benefits
+of using these commands will allow you in one word to sum up a long phrase,
+and social commands are sometimes used as triggers. More often they are a nice
+simple command to express yourself. The command list is as follows.
+
+Touch = Touch is a sense requiring an object to be touched.
+
+Touch me/self = You touch yourself. Eeeewww feels gross doesn't it?
+
+Touch (target name) = You touch (target name).
+==See also==
+Emote, Social actions, Commands, Epic, Monolith
+#0
+
+Tradeskills
+Tradeskills - Last Edited: 2027-01-01
+=====================================
+A character can learn one tradeskill: mining, forging or crafting. Mining
+gathers ore from mines. Forging makes armor and weapons from recipes, while
+crafting makes jewelry, accessories and cloaks.
+
+At a tradeskill teacher, use practice to hear the choices, then practice
+forge, practice mine or practice craft to choose. Read the individual skill
+page before choosing.
+==See also==
+Mine, Forge, Craft
+#0
+
+Train
+Train - Last Edited: 2027-01-01
+===============================
+Syntax: train
+
+At a friendly Nexus sage, Train spends epic points to improve the attribute
+governed by that stone. Training is refused when the attribute has already
+reached 100 or the character lacks the required epics. Wait for the result
+before attempting more training.
+==See also==
+Nexus, Attributes, Epic
+#0
+
+Training Dummy
+Training Dummy - Last Edited: 2027-01-01
+========================================
+Syntax: dummy [report|reset|help]
+
+A training dummy records damage without retaliating and remains at full
+health. It is anchored in its room, accepts no items or coins, and cannot be
+charmed.
+
+Use dummy report to see its armor class, saves and accumulated damage. Use
+dummy reset to clear the meter, or dummy help for the command summary.
+==See also==
+Score
+#0
+
+Transcendent
+Transcendent - Last Edited: 2027-01-01
+======================================
+A Transcendent is a multiclassed Reaver/Psionicist.
+#0
+
+Troll skin
+Troll skin - Last Edited: 2027-01-01
+====================================
+Swamp trolls have developed a highly resistant leathery skin from eons of
+dwelling within treacherous environments. Their skin mitigates melee damage.
+It is also rumored that their skin is highly susceptible to flame based
+attacks.
+#0
+
+Trophy frags
+Trophy frags - Last Edited: 2027-01-01
+======================================
+This command lists the racewar players you have slain.
+==See also==
+Frag, Pvp
+#0
+
+Tug
+Tug - Last Edited: 2027-01-01
+=============================
+Tug is a social command, or an Emote. Typing this command will allow you to
+tug on someone's sleeve, using preprogrammed commands. The benefits of using
+these commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Tug = Tug on whose sleeve?
+
+Tug me/self = You tug on your own sleeves, and feel uncomfortable.
+
+Tug (target name) = You tug on (target name) sleeve, hoping for his attention.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Tweak
+Tweak - Last Edited: 2027-01-01
+===============================
+Tweak is a social command, or an Emote. Typing this command will allow you to
+Tweak, using preprogrammed commands. The benefits of using these commands will
+allow you in one word to sum up a long phrase, and social commands are
+sometimes used as triggers. More often they are a nice simple command to
+express yourself. The command list is as follows.
+
+Tweak = Whose nose do you want to tweak?
+
+Tweak me/self = You tweak your own nose.  HONK!
+
+Tweak (target name) = You tweak (target name) nose.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Twibble
+Twibble - Last Edited: 2027-01-01
+=================================
+Twibble is a social command that often is used to show boredom. Twibbling
+involves moving your thumbs around each other in a circle.
+==See also==
+Socials, Commands, Tap
+#0
+
+Twiddle
+Twiddle - Last Edited: 2027-01-01
+=================================
+Twiddle is a social command, or an Emote. Typing this command will allow you
+to Twiddle your thumbs, using preprogrammed commands. The benefits of using
+these commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Twiddle = You patiently twiddle your thumbs.
+
+Twiddle me/self = You patiently twiddle your thumbs at yourself.
+
+Twiddle (target name) = You patiently twiddle your thumbs at (target name)
+==See also==
+Emote, Social actions, Commands
+#0
+
+Twirl
+Twirl - Last Edited: 2027-01-01
+===============================
+Twirl is a social command, or an Emote. Typing this command will allow you to
+Twirl, using preprogrammed commands. The benefits of using these commands will
+allow you in one word to sum up a long phrase, and social commands are
+sometimes used as triggers. More often they are a nice simple command to
+express yourself. The command list is as follows.
+
+Twirl = You twirl around gracefully.
+
+Twirl me/self = You twirl around in circles until you stagger and fall flat on
+your face.
+
+Twirl (target name) = You twirl (target name) around gracefully.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Two-Handed Sword Mastery
+Two-Handed Sword Mastery - Last Edited: 2027-01-01
+==================================================
+Centaurs gain Two-Handed Sword Mastery at level 31. This passive ability
+grants full proficiency in two-handed slashing weapons.
+==See also==
+Centaur, Wield, Innate
+#0
+
+Ultarium
+Ultarium - Last Edited: 2027-01-01
+==================================
+==Characteristics==
+* Levels 25-50+
+
+==Description==
+The Sky City of Ultarium is a place of mystery and wonder, built high up in
+the mountain peaks of a desolate and secluded island. The city is famed and
+renowned amongst scholars and practitioners of the arcane magics, and rumors
+that a discovery of a new potent magic led to the first Star Magus have
+circulated for years.
+
+For players Ultarium is good for mid levels, with numerous mobs for
+experience, as well as some well-rounded equipment. A corrupt council runs
+the city from within a huge fortress that should be attempted only by groups
+of high level players as it can be quite dangerous, though the rewards for
+defeating the council members equal the peril.
+==See also==
+ZONES, Star Magus, Mobs, Equipment
+#0
+
+Unconscious
+Unconscious - Last Edited: 2027-01-01
+=====================================
+Certain actions within the game lead to a player or mobile being rendered
+unconscious. Wait for unconsciousness to wear off. Then try wake if still
+asleep; type stand; type alert.
+
+Mercenaries have the chance to knock an opponent unconscious for a short
+period of time on a successful headbutt. If knocked unconscious, you are
+unable to do anything or defend yourself in any way.
+
+The chances of a headbutt knocking someone unconscious depend on the
+attacker's skill, relative levels, agility and luck.
+==See also==
+Double headbutt, Headbutt
+#0
+
+Undead
+Undead - Last Edited: 2027-01-01
+================================
+The undead are a type of creature that has been animated in undeath.  Undead
+creatures have certain resistances to magic and are harder to detect because
+of their lack of lifeforce.
+==See also==
+Races, Classes, Necromancer, Dark Compact
+#0
+
+Undead Fealty
+Undead Fealty - Last Edited: 2027-01-01
+=======================================
+Lower-level undead may refrain from attacking a character with Undead
+Fealty. This passive ability is gained by Eladrin at level 30 and Liches at
+level 1. It does not protect against every attack or an undead creature that
+remembers hostility.
+==See also==
+Eladrin, Lich, Innate
+#0
+
+Undress
+Undress - Last Edited: 2027-01-01
+=================================
+Undress is a social command, or an Emote. Typing this command will allow you
+to undress, using preprogrammed commands. The benefits of using these commands
+will allow you in one word to sum up a long phrase, and social commands are
+sometimes used as triggers. More often they are a nice simple command to
+express yourself. The command list is as follows.
+
+Undress = You undress, removing all your clothes until you stand naked.
+
+Undress me/self = You undress yourself as slowly as possible to stimulate your
+audience.
+
+Undress (target name) = You stare lustily at (target name), undressing him
+with your eyes.
+==See also==
+Emote, Social actions, Commands
 #0
 
 Unspecialization
@@ -25364,6 +27373,102 @@ None.
 4th Circle: unmaking
 #0
 
+Vis
+Vis - Last Edited: 2027-01-01
+=============================
+Syntax: vis [0]
+
+Vis reports whether the character is invisible. Vis 0 ends the character's
+own invisibility.
+==See also==
+Invisibility, Concealment
+#0
+
+Visionary
+Visionary - Last Edited: 2027-01-01
+===================================
+Visionary is a multiclassed Ranger/Psionicist combination.
+#0
+
+Vulnerability
+Vulnerability - Last Edited: 2027-01-01
+=======================================
+An innate vulnerability, such as the Thri-Kreen vulnerability to cold or the
+Swamp Troll vulnerability to fire means that these classes will take extra
+damage from cold or fire based spells.
+==See also==
+Arieks Shattering Iceball, SUNRAY, Ice Storm, Fireball, Solar Flare
+#0
+
+Vulnerable to Cold
+Vulnerable to Cold - Last Edited: 2027-01-01
+============================================
+Thri-Kreen have this passive weakness. Cold spells cause extra damage and
+may slow the victim after a failed saving throw.
+==See also==
+Thri-Kreen, Slow Poison, Innate
+#0
+
+Vulnerable to Fire
+Vulnerable to Fire - Last Edited: 2027-01-01
+============================================
+Creatures with this passive weakness take extra damage from fire spells.
+Fireshield and Protection From Fire modify the amount of damage.
+==See also==
+Troll, Fireshield, Protection From Fire
+#0
+
+Vulnerable to Sun
+Vulnerable to Sun - Last Edited: 2027-01-01
+===========================================
+Creatures with this passive weakness lose hit points in direct sunlight.
+This burning does not reduce hit points below 1. Twilight, swamp or forest
+terrain, a Globe of Darkness and Bloodlust day prevent the ordinary sunlight
+damage.
+==See also==
+Globe of Darkness, Drow Elf, Innate
+#0
+
+Wait
+Wait - Last Edited: 2027-01-01
+==============================
+Wait is a social command, or an Emote. Typing this command will allow you to
+let others know you are being left behind, using preprogrammed commands. The
+benefits of using these commands will allow you in one word to sum up a long
+phrase, and social commands are sometimes used as triggers. More often they
+are a nice simple command to express yourself. The command list is as follows.
+
+Wait = Aw, feeling left behind?
+
+Wait me/self = Aw, feeling left behind?
+
+Wait (target name) = Aw, feeling left behind?
+==See also==
+Emote, Social actions, Commands
+#0
+
+Wall Climbing
+Wall Climbing - Last Edited: 2027-01-01
+=======================================
+Thieves gain Wall Climbing at level 56. This passive ability gives a chance
+to climb past certain magical walls when attempting to move through them. It
+does not guarantee passage, and bypassing a damaging wall can still cause
+injury.
+==See also==
+Thief, Innate
+#0
+
+Warcallers Fury
+Warcallers Fury - Last Edited: 2027-01-01
+=========================================
+Orogs gain Warcallers Fury at level 21. This passive ability increases
+physical damage. The bonus depends on level and the number of the victim's
+group members present, and fellow holders in the attacker's group and room
+can add to it. A larger opposing group can increase the bonus.
+==See also==
+Orog, Group, Innate
+#0
+
 Warding Faith
 Warding Faith - Last Edited: 2027-01-01
 =======================================
@@ -25375,3 +27480,349 @@ Epic Warding Faith makes the ward larger.
 Clerics of the Healer path gain it at level 30. It is always active.
 ==See also==
 Healer, Epic Warding Faith
+#0
+
+Wave
+Wave - Last Edited: 2027-01-01
+==============================
+Wave is a social command, or an Emote. Typing this command will allow you to
+Wave your hands, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Wave = You wave.
+
+Wave me/self = Hmmm, I think you already left.
+
+Wave (target name) = You wave aloha to (target name)
+==See also==
+Emote, Social actions, Commands
+#0
+
+Welcome
+Welcome - Last Edited: 2027-01-01
+=================================
+Welcome is a social command, or an Emote. Typing this command will allow you
+to welcome someone, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Welcome = Welcome who?
+
+Welcome me/self = You welcome yourself here, since no one else will.
+
+Welcome (target name) = You welcome (target name) warmly, introducing him to
+everyone.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Wet
+Wet - Last Edited: 2027-01-01
+=============================
+Some water effects leave a character wet for a time. Fireshield evaporates
+the water and prevents this condition from being applied.
+
+Wet is a social command, or an Emote. Typing this command will allow you to
+splash, using preprogrammed commands. The benefits of using these commands
+will allow you in one word to sum up a long phrase, and social commands are
+sometimes used as triggers. More often they are a nice simple command to
+express yourself. The command list is as follows.
+
+Wet = You feel something wet and warm running down your legs.
+
+Wet me/self = You splash your self in the face with cold water.
+
+Wet (target name) = You splash (target name) with a bucket of ice cold water!!
+==See also==
+Fireshield, Score, Emote, Social actions, Commands
+#0
+
+Whap
+Whap - Last Edited: 2027-01-01
+==============================
+Whap is a social command, or an Emote. Typing this command will allow you to
+whap someone, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Whap = What? Where? Why? How?
+
+Whap me/self = Sheesh, you must feel silly...
+
+Whap (target name) = You whap (target name) upside the head. WHAP!
+==See also==
+Emote, Social actions, Commands
+#0
+
+Whatever
+Whatever - Last Edited: 2027-01-01
+==================================
+Whatever is a social command, or an Emote. Typing this command will allow you
+to let someone know 'whatever', using preprogrammed commands. The benefits of
+using these commands will allow you in one word to sum up a long phrase, and
+social commands are sometimes used as triggers. More often they are a nice
+simple command to express yourself. The command list is as follows.
+
+Whatever = You mutter 'whatever.'
+
+Whatever me/self = You are so fed up with yourself! Sheesh!
+
+Whatever (target name) = You get fed up with (target name), and mutter
+'whatever'.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Wheeze
+Wheeze - Last Edited: 2027-01-01
+================================
+Wheeze is a social command, or an Emote. Typing this command will allow you to
+Wheeze at someone, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Wheeze = You wheeze heavily.
+
+Wheeze me/self = You wheeze heavily.
+
+Wheeze (target name) = You wheeze heavily.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Whimper
+Whimper - Last Edited: 2027-01-01
+=================================
+Whimper is a social command, or an Emote. Typing this command will allow you
+to Whimper at someone, using preprogrammed commands. The benefits of using
+these commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Whimper = You whimper softly.
+
+Whimper me/self = You can't whimper loudly enough...
+
+Whimper (target name) = You whimper softly at (target name)
+==See also==
+Emote, Social actions, Commands
+#0
+
+Whine
+Whine - Last Edited: 2027-01-01
+===============================
+Whine is a social command, or an Emote. Typing this command will allow you to
+Whine at someone, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Whine = Pleeeeeease? Come on! Let's go! Pleeeease?
+
+Whine me/self = You whine at yourself, which really does not accomplish
+anything...
+
+Whine (target name) = You whine at (target name).  Come on, he's gotta change
+his mind, eventually!
+==See also==
+Emote, Social actions, Commands
+#0
+
+Whip
+Whip - Last Edited: 2027-01-01
+==============================
+Whip is an emote. You can type Whip (someone/name)The text displayed is "You
+pull out a whip, get cracking!" Emotes are useful when you do not want to
+type complete phrases to describe feelings, or a situation.
+==See also==
+Socials, Commands
+#0
+
+Whistle
+Whistle - Last Edited: 2027-01-01
+=================================
+Whistle is a social command, or an Emote. Typing this command will allow you
+to Whistle a jaunty tune, using preprogrammed commands. The benefits of using
+these commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Whistle = You whistle innocently.
+
+Whistle me/self = You whistle to yourself...
+
+Whistle (target name) = You whistle appreciatively at (target name)
+==See also==
+Emote, Social actions, Commands
+#0
+
+Wiggle
+Wiggle - Last Edited: 2027-01-01
+================================
+Wiggle is a social command, or an Emote. Typing this command will allow you to
+Wiggle your booty, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Wiggle = You wiggle your bottom.
+
+Wiggle me/self = You wiggle your bottom, and your pants fall down around your
+ankles.
+
+Wiggle (target name) = You wiggle your bottom at (target name)
+==See also==
+Emote, Social actions, Commands
+#0
+
+Will
+Will - Last Edited: 2027-01-01
+==============================
+Syntax: will '<power>' [victim]
+
+Users of mana manifest powers with Will. The power must be known and its
+normal costs and target restrictions still apply. Will cannot be used while
+berserk.
+==See also==
+Psionicist, Cast
+#0
+
+Wince
+Wince - Last Edited: 2027-01-01
+===============================
+Wince is a social command, or an Emote. Typing this command will allow you to
+Wince at someone, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Wince = You wince.
+
+Wince me/self = You look at yourself and wince in pain.. sad, huh?
+
+Wince (target name) = You look at (target name) and wince in pain.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Wink
+Wink - Last Edited: 2027-01-01
+==============================
+Wink is a social command, or an Emote. Typing this command will allow you to
+Wink at someone with you eyes, using preprogrammed commands. The benefits of
+using these commands will allow you in one word to sum up a long phrase, and
+social commands are sometimes used as triggers. More often they are a nice
+simple command to express yourself. The command list is as follows.
+
+Wink = You wink seductively.
+
+Wink me/self = You wink at yourself?? - what are you up to?
+
+Wink (target name) = You wink suggestively at (target name)
+==See also==
+Emote, Social actions, Commands
+#0
+
+Woodland Renewal
+Woodland Renewal - Last Edited: 2027-01-01
+==========================================
+Huntsmen gain Woodland Renewal at level 30. In forest terrain this passive
+ability supplies regeneration. It continues during combat at a reduced rate,
+instead of stopping.
+==See also==
+Huntsman, Ranger, Innate
+#0
+
+Woodseer
+Woodseer - Last Edited: 2027-01-01
+==================================
+Woodseer is the Halfling hometown. Its bartender is among those who offer
+world quests.
+==See also==
+Halfling, Hometown, Quest
+#0
+
+Woops
+Woops - Last Edited: 2027-01-01
+===============================
+Woops is a social command, or an Emote. Typing this command will allow you to
+signal a typo, using preprogrammed commands. The benefits of using these
+commands will allow you in one word to sum up a long phrase, and social
+commands are sometimes used as triggers. More often they are a nice simple
+command to express yourself. The command list is as follows.
+
+Woops = You let everyone know that you make a lot of typos.
+
+Woops me/self = You let everyone know that you make a lot of typos.
+
+woops (target name) = You let everyone know that you make a lot of typos.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Worship
+Worship - Last Edited: 2027-01-01
+=================================
+Worship is a social command, or an Emote. Typing this command will allow you
+to Worship someone like a deity, using preprogrammed commands. The benefits of
+using these commands will allow you in one word to sum up a long phrase, and
+social commands are sometimes used as triggers. More often they are a nice
+simple command to express yourself. The command list is as follows.
+
+Worship = You make a few signs and pledge your allegiance to the gods.
+
+Worship me/self = You find that you are the only one you truly have faith in.
+
+Worship (target name) = You worship (target name), and crawl at his feet.
+==See also==
+Emote, Social actions, Commands
+#0
+
+Ws directions
+Ws directions - Last Edited: 2027-01-01
+=======================================
+From the front gates (Outside the Woodseer Gates):
+*6w 1n :                       To Bank
+*4w 1s 1u :                    To Inn
+*9w 3n 4u 3n 1e :              To Auction
+*3w 1s :                       To Basic shop
+==See also==
+Auction, Bank, Inn
+#0
+
+Yggdrasil
+Yggdrasil - Last Edited: 2027-01-01
+===================================
+Yggdrasil is a great ash tree found on the Astral Plane.  The tree is ancient,
+magical and one of a kind.  Rumor has it the tree is a great portal leading to
+an ancient and reclusive race of giants.
+==See also==
+Astral plane, Planes
+#0
+
+Zone connector
+Zone connector - Last Edited: 2027-01-01
+========================================
+A zone connector refers to a small zone that connects two parts of the map.
+Often zone connectors can be identified because they are marked as a zone, and
+you can see the other end of the zone, beyond a set of uncrossable mountains
+etc. Zone connectors sometimes have aggressive monsters in them, or hidden
+exists, but most are harmless, and exploring is encouraged.
+==See also==
+Credits, Map, ZONES
+#0
+
+Zone hit
+Zone hit - Last Edited: 2027-01-01
+==================================
+A zone hit is a raid attacking opposing players inside of a zone.  Zone hits
+are often directed at players doing high level zones.  Zone hits are best done
+while the opposition is performing a CR.  Luck and timing along with good
+scouting are essential in a great zone hit.
+==See also==
+Cr, Pvp, Raid, ZONES
