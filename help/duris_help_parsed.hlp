@@ -112,7 +112,7 @@ their current state of consciousness (sleeping, etc.).
 Example: echoa LET THE QUEST BEGIN
          will display to everyone (besides you) as
          LET THE QUEST BEGIN
-	See also:god gshout ,god echo ,god echoz
+	See also:godgshout ,godecho ,god echoz
 #0
 
 Idea
@@ -165,7 +165,7 @@ Shadow Aura - Last Edited: 2007-04-20 14:02:09 by Unknown
 This spell intensifies the aura that the victim"s life force emits.
 When soul linked to a warlock, their energy transfer is greatly
 intensified.
-	See also:soullink
+	See also:soul link
 #0
 
 Supernova
@@ -342,7 +342,7 @@ This ability is taught by a happy bard within the Temple of the Sun.
 Allowable Classes:
 * All
 ==See also==
-epic skills, epic points, skill, charisma
+epic skills, Epic, skill, charisma
 #0
 
 Dharma
@@ -392,7 +392,7 @@ Call asura - Last Edited: 2010-08-08 19:18:55 by kitsero
 * Type of spell:  Summoning
 "Call Asura" recalls the soul of the slain to their corpse, creating an
 Asura. Asura's by nature are rogues, and they are naturally invisible.
-	See also:masspreserve ,sensefollower ,order ,pets ,preserve
+	See also:mass preserve ,sense follower ,order ,pets ,preserve
 #0
 
 Holy aura
@@ -408,7 +408,7 @@ provides protection against dispel good/evil and (un)holy word spells.
 "Holy Aura" also protects the caster from a small amount of physical
 damage from opposite aligned creatures.
 ==See also==
-dispelgood, dispelevil, holyword, unholyword, lesser sanctuary, fireshield, coldshield, cleric, paladin
+dispel good, dispel evil, holy word, unholy word, lesser sanctuary, fireshield, coldshield, cleric, paladin
 #0
 
 Call deva
@@ -887,7 +887,7 @@ Airy Water - Last Edited: 2017-09-19 00:36:23 by lohrr
 caster when he is submerged in a large body of water, making verbal
 communication and regular breathing possible.
 ==See also==
-Waterbreathing
+Water Breathing
 #0
 
 Alchemist
@@ -904,7 +904,7 @@ in order to be truly functional.
 ==See also==
 * Alchemist Skills
 * Mix
-* Potions|Potions
+* Potions
 ==Allowed races==
 None.
 ==Innate abilities==
@@ -1652,9 +1652,9 @@ Should one flee while in a reclined position, he will simply
 scramble to his feet rather than failing entirely like most other
 actions.
 ==See also==
-* Bodylam
+* Bodyslam
 * Flee
-* Reclined
+* Recline
 * Sit
 * Trip
 The following help topics also matched your search:
@@ -1760,7 +1760,7 @@ Astral Affinity - Last Edited: 2007-04-20 14:02:09 by Unknown
 As the Psycheporter progresses in power, the inhabitants of his native
 plane become enamoured with him, and therefore resist the urge to attack.
 ==See also==
-psycheporter ,Plane Shift|plane shift
+psycheporter ,Plane Shift
 #0
 
 Astral plane
@@ -3713,7 +3713,7 @@ spell is cast because many spells have similar names and the abbreviations
 may not be obvious at once. Experimentation in a safe forum is the best
 idea to insure that no disasters occur.
 ==See also==
-spellsystem, spellslot, spellcircle, spellfailure, magic, memorize, pray, assimilate, tupor, commune, caster
+spell system, spell slot, spell circle, spell failure, magic, memorize, pray, assimilate, tupor, commune, caster
 The following help topics also matched your search:
  Caster
  Outcast
@@ -4000,7 +4000,6 @@ Allowable Classes:
 * Sorcerer
 ==See also==
 * Epic
-* Epic points
 * Epic skills
 * Quick Chant
 * Skills
@@ -4428,7 +4427,7 @@ This skill lets you recognize and identify clerical-type spells as they are
 being cast by others. As you become more proficient in the category, you
 will recognize more spells.
 ==See also==
-sorcerousspellknowledge, shamanspellknowledge
+sorcerous spell knowledge, shaman spell knowledge
 #0
 
 Climb
@@ -4484,7 +4483,7 @@ Foo is a mostly unknown to Duris, but oddly his name is scratched to the
 bottom of each boat. If a Foo appears, most coder scripts will accept his
 function calls, except the "Kvark".
 ==See also==
-zonegod, immortals
+zone god, immortals
 #0
 
 Coins
@@ -5242,7 +5241,7 @@ dracolich to use the following special attacks:
 Effectiveness of some of these attacks may be hindered by the dracolich's
 ability to maneuver whist in combat, and in the general struggle to obey
 your commands they may pause from one instruction to another.
-	See also:masspreserve ,order ,pets ,preserve
+	See also:mass preserve ,order ,pets ,preserve
 #0
 
 Create Golem
@@ -5270,7 +5269,7 @@ Create greater dracolich - Last Edited: 2010-08-08 19:16:50 by kitsero
 If the Necromancer has a suitable corpse at his feet, "Create Dracolich"
 will transform the corpse into a powerful winged dragon more powerful than
 its counterpart, "Create Dracolich".
-	See also:masspreserve ,order ,pets ,preserve
+	See also:mass preserve ,order ,pets ,preserve
 #0
 
 Create Sound
@@ -5448,7 +5447,7 @@ Cure Critical - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Healing
 "Cure Critic" cures more damage than the similar spells "Cure Light" and
 "Cure Serious", but less than the much more powerful spell "Heal."
-	See also:curelight ,cureserious
+	See also:cure light ,cure serious
 #0
 
 Cure Disease
@@ -5473,7 +5472,7 @@ Cure Light - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Healing
 "Cure Light" cures physical damage, although less than its more powerful
 counterparts "Cure Serious" and "Cure Critic."
-	See also:cureserious ,curecritic
+	See also:cure serious ,cure critic
 #0
 
 Cure Serious
@@ -5486,7 +5485,7 @@ Cure Serious - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Healing
 "Cure Serious" cures more physical damage than the similar "Cure Light"
 spell, but less than the "Cure Critic" spell.
-	See also:curelight ,curecritic
+	See also:cure light ,cure critic
 #0
 
 Curious
@@ -5528,7 +5527,7 @@ known, but rumors have circulated indicating that the change is
 significant.
 Note: The effects of this spell can only be counteracted by the spell
 "Remove Curse."
-	See also:removecurse
+	See also:remove curse
 The following help topics also matched your search:
  Cursed arrows
  Remove Curse
@@ -5676,7 +5675,7 @@ This spell blankets the room in a cloak of magical darkness, through which
 no light will penetrate. It will also dispel "continuallight|Continual Light"
 spells in a room. If this spell is cast upon a magically illuminating item,
 "Darkness" will smother the light emanating from it.
-	See also:continuallight
+	See also:continual light
 The following help topics also matched your search:
  Artifact_maceoflightanddarkness
  Globe of Darkness
@@ -5758,7 +5757,7 @@ Death Blessing - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Enchantment
 This potent spell grants all those grouped with the caster "Vitality" and
 "Protection from Living" spells.
-	See also:protectionfromliving ,vitality
+	See also:protection from living ,vitality
 #0
 
 Death Field
@@ -5788,7 +5787,7 @@ Death knight stats:    Unlike Liches, Death Knights wear heavy armor and
                        the weapons of warriors. They will usually be riding
                        a nightmare which they often summon to do their
                        bidding.
-	See also:antipaladin ,skillantipaladin
+	See also:anti-paladin ,skill anti-paladin
 #0
 
 Deathlord
@@ -5840,7 +5839,7 @@ By dark ritual the character is surrounded by a dark aura of power. When
 a victim comes into contact with this aura it will weaken their defenses
 versus all sorts of magic allowing their enemies a stronger chance of
 winning.
-	See also:antipaladin ,innate
+	See also:anti-paladin ,innate
 #0
 
 Defend
@@ -5874,7 +5873,7 @@ Deflect - Last Edited: 2007-04-19 19:17:10 by Unknown
 the protected Mage back at the caster. The enemy caster then absorbs the
 same adverse effects from the spell that he cast. "Deflect" will expire
 after a successful attack from an offensive spell.
-	See also:arcaneblock
+	See also:arcane block
 #0
 
 Delete
@@ -5893,7 +5892,7 @@ The Illusionist is a master of deception and fallacy, both of which are
 used by the Delirium spell to create a supreme spell of misdirection. A foe
 targeted seemingly falls under a blanket of confusion and their ability to
 deal with the simple reality of direction is lost.
-	See also:illusionist ,skillillusionist
+	See also:illusionist ,skill illusionist
 #0
 
 Demonic rider
@@ -6014,7 +6013,7 @@ This spell enables the caster to see invisible things and aids in the
 detection of illusion type spells possibly lowering the effect of some
 damage related illusion spells and aids in seeing through illusions such
 as Mask and cloneform|Clone Form.
-	See also:detectinvisibility ,cloneform ,invisibility
+	See also:detect invisibility ,clone form ,invisibility
 #0
 
 Detect Invisibility
@@ -6208,7 +6207,7 @@ allows the caster to teleport to any player or mob within that zone without
 possibility of arriving in the wrong place. This spell is distance-specific
 and can only be used within a certain number of rooms dependant on the
 proficiency of the caster.
-	See also:spiritjump ,teleport
+	See also:spirit jump ,teleport
 #0
 
 Directions
@@ -6392,7 +6391,7 @@ Dispel Evil - Last Edited: 2007-04-20 14:02:09 by Unknown
 "Dispel Evil" will only affect evil creatures, inflicting physical damage
 dependent on the caster"s proficiency. Be warned that this spell has a
 tendency to turn on the caster, should the caster be evil.
-	See also:dispelgood
+	See also:dispel good
 #0
 
 Dispel Good
@@ -6406,7 +6405,7 @@ Dispel Good - Last Edited: 2007-04-20 14:02:09 by Unknown
 "Dispel Good" will only affect good creatures, inflicting physical damage
 dependent on the caster"s proficiency. Be warned that this spell has a
 tendency to turn on the caster, should the caster be good.
-	See also:dispelevil
+	See also:dispel evil
 #0
 
 Dispel Invisible
@@ -6453,7 +6452,7 @@ Disperse Flames - Last Edited: 2007-04-20 14:02:09 by Unknown
 When in a state of pure mental focus, the Pyrokinetic can twist and bend
 any fire based onslaught, negating the damage entirely.
 ==See also==
-Fire Aura|fire aura ,Flame Mastery|flame mastery
+Fire Aura ,Flame Mastery
 #0
 
 Display
@@ -6609,7 +6608,7 @@ This skill is automatic and occasionally gives you an extra attack for each
 combat round. The likelihood of the extra attack is dependent upon your
 proficiency in this area.
 ==See also==
-Triple Attack|triple attack ,Quadruple Attack|quadruple attack ,warrior, ranger, mercenary, rogue, berserker, monk, reaver
+Triple Attack ,Quadruple Attack ,warrior,ranger,mercenary,rogue,berserker,monk,reaver
 #0
 
 Double headbutt
@@ -7182,7 +7181,7 @@ Earthen Grasp - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Elemental
 "Earthen Grasp" causes an earthen fist to burst from the ground, grasping
 the victim (preventing him from moving) and doing minor damage.
-	See also:Greater Earthen Grasp|greater earthen grasp
+	See also:Greater Earthen Grasp
 The following help topics also matched your search:
  Greater Earthen Grasp
 #0
@@ -7847,7 +7846,7 @@ Entropy Storm - Last Edited: 2007-04-20 14:02:09 by Unknown
 to assume a frightening visage. Upon seeing this visage, immense  and sudden
 fear can cause anyone not grouped with the caster to flee in terror in a
 random direction.
-	See also:cloakoffear
+	See also:cloak of fear
 #0
 
 Epic
@@ -7865,7 +7864,7 @@ You can gain these epic points from either finding and touching the many runesto
 From level 51 onwards, you must seek out a specific stone (listed above)  and touch it to receive the level.  You may also level by accruing 2x the required amount of epics, then touching any stone.  The cost to you will remain the same. You will not be charged double epics for touching a runestone that is not specific to your level.
 **Multi-classes no longer need double epics to level.**
 ==See also==
-* Monoliths
+* Monolith
 * Skills
 * Runestone
 The following help topics also matched your search:
@@ -7937,7 +7936,7 @@ Eshabalas Vitality - Last Edited: 2007-04-20 14:02:09 by Unknown
 This spell infuses your lifeforce with the power of Eshabala, expanding the
 lifeforce capacity by a significant amount for a limited period of time,
 with the amount dependent on the level of the caster.
-	See also:unholystrength ,vitality
+	See also:unholy strength ,vitality
 #0
 
 Essence of the Wolf
@@ -8149,7 +8148,7 @@ Etherportal - Last Edited: 2007-04-19 19:17:11 by Unknown
 victim, opening an artery of pure light energy that serves as a conduit
 between those two points. This allows directed teleportation of large
 numbers of people between those locations.
-	See also:shadowgate ,dispelmagic ,moonwell ,wormhole
+	See also:shadow gate ,dispel magic ,moonwell ,wormhole
 #0
 
 Evade
@@ -8347,7 +8346,7 @@ Faerie Fog - Last Edited: 2007-04-20 14:02:09 by Unknown
 see the target in order for it to take effect. The fog can also bring
 victims out of hiding or perhaps even reveal their true identity.
 ==See also==
-dispelinvisible, druid, invisibility
+dispel invisible, druid, invisibility
 #0
 
 Faerie Sight
@@ -8399,7 +8398,7 @@ Fear - Last Edited: 2007-04-19 19:17:11 by Unknown
 * Duration:       Instantaneous
 * Type of spell:  Fear
 If successful, "Fear" will cause the victim to flee in terror.
-	See also:cloakoffear ,flee
+	See also:cloak of fear ,flee
 The following help topics also matched your search:
  Cloak of Fear
  Vortex of Fear
@@ -8489,7 +8488,7 @@ Rangers, Reavers, Paladins, Anti-Paladins, Monks and Dreadlords are grouped.
 Each sub-class has its own experience chart according to which they gain
 levels.
 NOTE: Use "help <classname>" for information on each of the sub-classes.
-	See also:warrior ,ranger ,paladin ,antipaladin ,berserker ,reaver ,monk
+	See also:warrior ,ranger ,paladin ,anti-paladin ,berserker ,reaver ,monk
 #0
 
 Fill
@@ -8574,7 +8573,7 @@ Fire Ward - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Elemental
 "Fire Ward" provides protection from fire-based attacks, beings and fire in
 general to the recipient.
-	See also:coldward ,protectionfromfire
+	See also:cold ward ,protection from fire
 #0
 
 Fireball
@@ -8812,7 +8811,7 @@ battle, flanking them and attacking from unexpected positions, making it
 harder to dodge and parry their vicious attacks and allowing them to cause
 even more damage.
 You cannot flank someone in a single file room.
-	See also:dreadlord ,skilldreadlord
+	See also:dreadlord ,skill dreadlord
 #0
 
 Flash
@@ -8841,7 +8840,7 @@ such attempts. You will lose a significant amount of moves on a flee.
 * Disengage
 * Retreat
 * Wimpy
-* Wordofrecall
+* Word of Recall
 The following help topics also matched your search:
  Control flee
  Deceptive flee
@@ -9091,7 +9090,7 @@ Warning: While foraging, you cannot enter new commands for a period of
 time, making you prone to attack. So, be sure you are relatively
 safe before foraging!
 ==See also==
-forestdruid, alchemist, ingredients, commands, mix, terrain
+forest druid, alchemist, ingredients, commands, mix, terrain
 #0
 
 Forest druid
@@ -9256,7 +9255,6 @@ slaying anyone under level 40.
 * Pvp
 * Racewars
 * Ship combat
-* Trophy frags
 The following help topics also matched your search:
  Frags
  Trophy frags
@@ -9388,7 +9386,7 @@ Full heal - Last Edited: 2008-03-02 21:15:11 by Blaize
 This is a more potent version of the "Heal" spell, restoring a much greater
 deal of lifeforce to the victim.  It also cures blindness (if any), but
 cannot restore all hitpoints completely.
-	See also:cureblind ,heal ,blindness
+	See also:cure blind ,heal ,blindness
 #0
 
 Fume
@@ -9438,7 +9436,7 @@ Gaseous Cloud - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:	Elemental
 "Gaseous Cloud" sends a cloud of gas towards the victim, inflicting a large
 amount of damage. This spell also has the chance of poisoning the victim.
-	See also:removepoison ,slowpoison ,poison
+	See also:remove poison ,slow poison ,poison
 #0
 
 Gasp
@@ -9701,7 +9699,7 @@ Globe of Darkness - Last Edited: 2007-04-20 14:02:09 by Unknown
 "Globe of Darkness" creates a globe to appear over the casters" head which
 emanates total darkness around the room.  The dark globe travels with the
 caster until its duration expires or it is cancelled by "mage flame".
-	See also:mageflame
+	See also:mage flame
 #0
 
 Globe of Invulnerability
@@ -9716,7 +9714,7 @@ Globe of Invulnerability - Last Edited: 2007-04-20 14:02:09 by Unknown
 which is capable of blocking a great deal of spells. The number of blocked
 attacks upon the globe has no affect on its duration, and the globe
 provides no protection at all from physical assault.
-See also:Minor Globe of Invulnerability|minor globe of invulnerability ,Group Globe of Invulnerability|group globe of invulnerability
+See also:Minor Globe of Invulnerability ,Group Globe of Invulnerability
 The following help topics also matched your search:
  Group Globe of Invulnerability
  Minor Globe of Invulnerability
@@ -10072,7 +10070,7 @@ Goddemote - Last Edited: 2007-04-22 22:12:53 by Unknown
 Demote a player to level 1. It also rerolls all of the player"s attributes,
 as well as clears out all skills learned by the player.
 Example: demote fizzwig
-	See also:god advance
+	See also:godadvance
 #0
 
 Godecho
@@ -10083,7 +10081,7 @@ the room, regardless of their state of consciousness.
 Example: echo This is a test.
          will show to others as
          This is a test.
-	See also:god gshout ,god echoa ,god echoz
+	See also:godgshout ,godechoa ,god echoz
 The following help topics also matched your search:
  Godechoa
 #0
@@ -10120,7 +10118,7 @@ Godgoto - Last Edited: 2007-04-22 22:12:53 by Unknown
 Examples: goto 1201         -takes you to room 1201
           goto poofbrain    -takes you to Poofbrain
           goto lamp         -takes you to the top lamp in the database
-	See also:god teleport ,god trans
+	See also:godteleport ,godtrans
 #0
 
 Godgrant
@@ -10214,7 +10212,7 @@ For loading new objects or characters from the database. The format is:
 where <type> is either "obj" or "char", and number is the v-number of the
 object or character you wish to create.
 Example: load o 1400
-	See also:god lookup
+	See also:godlookup
 #0
 
 Godlookup
@@ -10226,14 +10224,14 @@ Syntax : lookup <room | zone | mob | obj> <pattern>
 Example: lookup o staff
 Gives you a listing of all items with staff in their short description
 along with their associated database number.
-	See also:god load ,god stat
+	See also:godload ,godstat
 #0
 
 Godpardon
 Godpardon - Last Edited: 2007-04-22 22:12:53 by Unknown
 =======================================================
 "Pardon" will remove the OUTLAW flag.
-	See also:god pflags ,god setbit
+	See also:godpflags ,godsetbit
 #0
 
 Godparticipation
@@ -10288,7 +10286,7 @@ get the default back, just type poofin with no argument.
 "Poofout" is the same as poofin, except is is the message seen by people in
 the room you are leaving when you do a "goto."
 To see what your current poofin/-out is, type "poofin ?" or "poofout?"
-	See also:god goto
+	See also:godgoto
 #0
 
 Godptell
@@ -10335,7 +10333,7 @@ Godrelease - Last Edited: 2007-04-22 22:12:53 by Unknown
 Syntax:  release <socket_number>
 This releases a given socket and the corresponding character"s
 connection.
-	See also:god ban ,god allow ,god users
+	See also:god ban ,god allow ,godusers
 #0
 
 Godrestore
@@ -10386,7 +10384,7 @@ Godsetattr - Last Edited: 2007-04-22 22:12:53 by Unknown
 command "setattr" with no arguments for a list of settable attributes.
 Example:
   > setattr fizzwig wis 18
-	See also:god setbit
+	See also:godsetbit
 #0
 
 Godsetbit
@@ -10400,7 +10398,7 @@ setbit char name flag-type value [on|off]
 setbit obj  name flag-type value [on|off]
 setbit dir  room-number flag-type value [on|off]
 setbit aff  name[aff-number] flag value [on|off]
-	See also:god pflags ,god setattr
+	See also:godpflags ,godsetattr
 #0
 
 Godsethome
@@ -10458,7 +10456,7 @@ Syntax:
    stat <char|mob #|"name">
    stat <obj|item #|"name">
 Do NOT reveal stats to mortals.  This is punishable by deletion.
-	See also:god lookup
+	See also:godlookup
 #0
 
 Godstring
@@ -10501,7 +10499,7 @@ Godteleport - Last Edited: 2007-04-22 22:12:53 by Unknown
 Syntax:  teleport <victim> <room # | character>
 This command changes the room of the victim to the desired location or
 the location of <character>.
-	See also:god goto ,god trans
+	See also:godgoto ,godtrans
 #0
 
 Godtitle
@@ -10520,7 +10518,7 @@ Syntax:  trans <victim>
 This lets you bring the victim into your current room.
 Note:  unless you are very high level, you cannot bring victims into
 places they could not go on their own, such as ocean rooms.
-	See also:god goto ,god trans
+	See also:godgoto
 #0
 
 Godusers
@@ -10532,7 +10530,7 @@ socket, idle time, room, and connection site, and connection status.
 With an argument, it gives you the same information but for just the
 single user.
 Do NOT reveal users" sites to other mortals.
-	See also:god ban ,god allow ,god release
+	See also:god ban ,god allow ,godrelease
 #0
 
 Godvis
@@ -10627,7 +10625,7 @@ With their heightened battle senses, the Ragelord is more able to take
 advantage of their opponents misadventure. Watching closely for failures
 in takedown maneuvers they grab the opportunity in the situation and slam
 their foe bodily to the ground, leaving them momentarily unable to respond.
-	See also:hammermastery
+	See also:hammer mastery
 The following help topics also matched your search:
  Grappler combat
 #0
@@ -10691,7 +10689,7 @@ Greater Ethereal Recharge - Last Edited: 2007-04-20 14:02:09 by Unknown
 This a spell is a more potent version of "Ethereal Recharge" that grants a
 recharge of hitpoints. It can only be use on beings composed of ethereal
 matter.
-	See also:etherealrecharge ,fullheal
+	See also:ethereal recharge ,full heal
 #0
 
 Greater Heal Undead
@@ -10705,7 +10703,7 @@ Greater Heal Undead - Last Edited: 2007-04-20 14:02:09 by Unknown
 This is a more potent version of the "Heal Undead" spell, restoring a much
 greater amount of hitpoints to the victim. It also cures blindness (if any),
 but cannot heal completely.
-	See also:cureblind ,fullheal
+	See also:cure blind ,full heal
 #0
 
 Greater Mending
@@ -10717,7 +10715,7 @@ Greater Mending - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Duration:       Instantaneous
 * Type of spell:  Spiritual
 This spell heals the victim a good amount, up to his maximum hitpoints.
-	See also:lessermending
+	See also:lesser mending
 #0
 
 Greater Pythonsting
@@ -10742,7 +10740,7 @@ Greater Ravenflight - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Duration:       Dependent on proficiency of caster
 * Type of spell:  Animal
 This spell acts as "Ravenflight", but affects all individuals in the room.
-	See also:greaterravenflight ,massfly
+	See also:mass fly
 #0
 
 Greater soul disturbance
@@ -10774,7 +10772,7 @@ Greater Spirit Anguish - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Spiritual
 This spell is the more powerful version of "Spirit Anguish", causing the
 victim"s spirit to undergo even more damage than its counterpart.
-	See also:spiritanguish
+	See also:spirit anguish
 #0
 
 Greater Spirit Sight
@@ -10881,7 +10879,7 @@ Grid - Last Edited: 2007-04-22 22:12:53 by Unknown
 ==================================================
 A system of reference lines that intersect at right angles to form uniformly sized squares.  Often but not always the squares can be 3 dimensional in shape.  For example a grid might be a 3 X 3 square, in which that grid would be 3 spaces in all directions including up and down.  Many of the planes feature grids that will loop on there grids.  When laying out a zone forming a grid often is helpful in designing the first area of a zone.
 ==See also==
-areamaking, zonegod
+areamaking, zone god
 #0
 
 Grifter
@@ -11052,7 +11050,7 @@ body to effectively transport their fellow members through the mists of
 magic to safety.
 WARNING: If the caster is overburdened they may leave some items
 behind at the spot where the spell was cast.
-See also:wordofrecall
+See also:word of recall
 #0
 
 Group Stone Skin
@@ -11444,7 +11442,7 @@ The Ragelord in their advance studies and training have developed an
 affinity in their weapon skills to the use of a Hammer. Whilst wielding
 their weapon of preference they naturally gain a better precision and
 accuracy in their melee strikes.
-	See also:hammermastery ,ragelord
+	See also:ragelord
 #0
 
 Hammer master
@@ -11507,7 +11505,7 @@ Harm - Last Edited: 2007-04-19 19:17:12 by Unknown
 "Harm" will remove a great deal of lifeforce from the victim, with the
 maximum amount lost being dependent on the proficiency of the caster. It is
 not (quite) possible to kill using this spell.
-	See also:fullharm
+	See also:full harm
 The following help topics also matched your search:
  Charm Animal
  Charm Person
@@ -11713,7 +11711,7 @@ Heal - Last Edited: 2007-04-19 19:17:12 by Unknown
 * Type of spell:  Healing
 "Heal" restores a great deal of lifeforce, and also cures blindness
 (if any), but cannot heal completely.
-	See also:cureblind ,fullheal ,blindness
+	See also:cure blind ,full heal ,blindness
 The following help topics also matched your search:
  Accelerated healing
  Aura of Improved Healing
@@ -11863,7 +11861,7 @@ himself. Imbued with the power of pure hellborne fire, the antipaladin not
 only has a more acute vampiric touch, but his touch extends through to the
 tip of his weapon. In other words, he can vamp while wielding and the vamp
 is based only on the dice of that weapon.
-	See also:vampirictouch
+	See also:vampiric touch
 #0
 
 Hellspawn
@@ -12001,7 +11999,7 @@ before you can conceal it. When you "look", this item should no longer
 appear in the room. You may "search" the room to re-discover the hidden
 item.
 ==See also==
-senselife, faeriefog, search
+sense life, faerie fog, search
 #0
 
 Highlord Guardian
@@ -12065,7 +12063,7 @@ target may be hit once and only once, regardless of proficiency in "dual
 wield" or "double attack."  Using "hitall", will cause you to be stunned for
 several rounds of combat, with the amount depending on how many targets you
 attempted to hit.
-	See also:doubleattack ,dualwield
+	See also:double attack ,dual wield
 #0
 
 Hitpoints
@@ -12695,7 +12693,7 @@ Improved Heal - Last Edited: 2007-04-20 14:02:09 by Unknown
 ===========================================================
 This skill improves the power of all healing spells. This is a passive
 innate and is always active.
-	See also:lessermending ,greatermending
+	See also:lesser mending ,greater mending
 The following help topics also matched your search:
  Aura of Improved Healing
 #0
@@ -13267,7 +13265,7 @@ Knight - Last Edited: 2007-04-19 19:17:13 by Unknown
 ====================================================
 This innate ability improves the horseman"s proficiency with lance-type
 weapons and his capability to "Trample".
-	See also:demonicrider ,cavalier
+	See also:demonic rider ,cavalier
 The following help topics also matched your search:
  Call knight
  Dark knight
@@ -13326,7 +13324,7 @@ When mounted on his trusty steed, the specialized Paladins and
 Anti-Paladins can charge their enemies with a lance (provided the have one
 equipped). This brave attack inflicts a great deal of damage and just may
 knock the victim to the ground.
-	See also:demonicrider ,cavalier
+	See also:demonic rider ,cavalier
 #0
 
 Languages
@@ -13377,7 +13375,7 @@ Dreadlords are natural leaders of the undead forces. With their extra
 sensory perceptions their presence as a troop leader can stir the blood of
 those alongside them increasing their lust for battle, prowess and ability
 for the slaughter.
-	See also:dreadlord ,skilldreadlord
+	See also:dreadlord ,skill dreadlord
 #0
 
 Leech
@@ -13410,7 +13408,7 @@ Lend Health - Last Edited: 2007-04-20 14:02:09 by Unknown
 This healing spell allows the transference of life energy and well being to
 the weak and hurt, removing it from the casters own health as a cost.
 ==See also==
-skillpsionicist ,psionicist
+skill psionicist ,psionicist
 #0
 
 Lesser Mending
@@ -13422,7 +13420,7 @@ Lesser Mending - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Duration:       Instantaneous
 * Type of spell:  Spiritual
 This spell heals the victim a small amount, up to his maximum hitpoints.
-	See also:greatermending ,mending
+	See also:greater mending ,mending
 #0
 
 Lesser resurrect
@@ -13697,7 +13695,7 @@ Lightning Curtain - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Electric
 This spell creates a curtain of lighting that blocks an exit, if someone
 tries to pass through this obstacle they take a large amount of damage.
-	See also:dispelmagic
+	See also:dispel magic
 #0
 
 Lightning Ring
@@ -13710,7 +13708,7 @@ Lightning Ring - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Electric
 This spell is similar to the "Lightning Bolt" spell, except that the bolt
 cast strikes multiple victims and is much more powerful and damaging.
-	See also:lightningbolt
+	See also:lightning bolt
 #0
 
 Link
@@ -14289,7 +14287,7 @@ Majorparalysis - Last Edited: 2007-04-22 22:12:53 by Unknown
 When effected by "Major Paralysis", the victim is prevented from entering
 any new commands for a limited time. This is a more powerful version of
 the "Minor Paralysis" spell.
-	See also:minorparalysis
+	See also:minor paralysis
 #0
 
 Malison
@@ -14303,7 +14301,7 @@ Malison - Last Edited: 2007-04-19 19:17:13 by Unknown
 "Malison" curses the victim, causing him to be more susceptible to magical
 attacks. "Malison" can be cured with the spell "Purify Spirit" or the
 duration it lasts can be shortened by the spell " id".
-	See also:purifyspirit
+	See also:purify spirit
 #0
 
 Mandolin
@@ -14463,7 +14461,7 @@ Mass Fly - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Generic
 This spell is identical to "Fly", except that it applies to any persons
 grouped with the caster.
-	See also:greaterravenflight ,fly ,flight
+	See also:greater ravenflight ,fly ,flight
 #0
 
 Mass Heal
@@ -14476,7 +14474,7 @@ Mass Heal - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Healing
 "Mass Heal" heals anyone and anything in the same room as the caster, for
 the same as a regular "Heal" spell.
-	See also:negativeenergyvortex ,heal
+	See also:negative energy vortex ,heal
 #0
 
 Mass Invisibility
@@ -14490,7 +14488,7 @@ Mass Invisibility - Last Edited: 2007-04-20 14:02:09 by Unknown
 The caster attempts to cast "Improved Invisibility" on every creature in
 the room, including himself/herself. All loose objects laying around in the
 room will also turn invisible.
-	See also:dispelinvisible ,detectinvisibility ,invisibility
+	See also:dispel invisible ,detect invisibility ,invisibility
 #0
 
 Mass Preserve
@@ -14502,7 +14500,7 @@ Mass Preserve - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Duration:       Dependent on proficiency of caster
 * Type of spell:  Generic
 This spell preserves all corpses in the room with the caster.
-	See also:massembalm ,preserve ,embalm
+	See also:mass embalm ,preserve ,embalm
 #0
 
 Massage
@@ -14603,7 +14601,7 @@ Memorizing or praying without specifying a spellname allows you to
 resume your studies/prayers and lists the time remaining to complete
 each spell.
 "Forget" lets you purge a spell from your active repertoire.
-	See also:spellslot ,cast ,practice ,meditate
+	See also:spell slot ,cast ,practice ,meditate
 #0
 
 Memory
@@ -14636,7 +14634,7 @@ Mending - Last Edited: 2007-04-19 19:17:13 by Unknown
 * Duration:       Instantaneous
 * Type of spell:  Spiritual
 This spell heals the victim a fair  mount, up to his maximum hitpoints.
-	See also:lessermending ,greatermending
+	See also:lesser mending ,greater mending
 The following help topics also matched your search:
  Greater Mending
  Lesser Mending
@@ -14819,7 +14817,7 @@ This spell encases the victim in a weak energy barrier which is capable of
 blocking low level spells. The number of blocked attacks upon the globe has
 no bearing on its duration and the globe provides no protection at all from
 physic l assault.
-	See also:Globe of Invulnerability|globe of invulnerability ,Group Globe of Invulnerability|group globe of invulnerability
+	See also:Globe of Invulnerability ,Group Globe of Invulnerability
 #0
 
 Minor Paralysis
@@ -14834,7 +14832,7 @@ This spell allows the caster to "freeze" his or her victim, preventing
 any actions by the victim for a limited time, or until someone strikes
 the victim. The more powerful version of this spell is known as "Major
 Paralysis".
-	See also:Major Paralysis|major paralysis
+	See also:Major Paralysis
 #0
 
 Minotaur
@@ -14987,7 +14985,7 @@ into your inventory and type mix bottle.
 As an example here is the recipe for the potion of Ice Missile -garlic,
 mandrake root. Make sure have 1 garlic and 1 mandrake root in your
 inventory and type: mix bottle
-	See also:throwpotion ,skillalchemist
+	See also:throwpotion ,skill alchemist
 #0
 
 Moan
@@ -15241,7 +15239,7 @@ Moonwell - Last Edited: 2007-04-19 19:17:13 by Unknown
 feet of the caster and the target and opens a conduit between those two
 points. This allows directed teleportation of large numbers of people
 between those locations.
-	See also:shadowgate ,Dispel Magic ,etherportal ,wormhole
+	See also:shadow gate ,Dispel Magic ,etherportal ,wormhole
 #0
 
 Morgeeth directions
@@ -15300,7 +15298,7 @@ Centaur must be wearing a saddle. Be careful! if the Centaur becomes tired
 of their rider, they may attempt to buck them from the saddle.
 Syntax:          buck
 ==See also==
-paladin, antipaladin, centaur, Summon Mount
+paladin, anti-paladin, centaur, Summon Mount
 The following help topics also matched your search:
  Mount Banishment Guides
  Mountain dwarf
@@ -15506,7 +15504,7 @@ Multiplay - Last Edited: 2009-04-17 23:15:37 by Blaize
 ======================================================
 READ HELP RULES
 ==See also==
-* Punishment
+* Punish
 * Raid
 * Rules
 The following help topics also matched your search:
@@ -15518,7 +15516,7 @@ Multiplaying - Last Edited: 2008-09-13 14:47:01 by Blaize
 =========================================================
 READ HELP RULES
 ==See also==
-* Punishment
+* Punish
 #0
 
 Mummify
@@ -15847,7 +15845,7 @@ material plane. All of the casters" enemies are sucked in for a split
 second and subjected to the ravaging effects of the raw negative energy
 bombardment. The casters" allies then gain the energy that their enemies
 have lost.
-	See also:massheal
+	See also:mass heal
 #0
 
 Nether Gate
@@ -16512,7 +16510,7 @@ Outdoorsneak - Last Edited: 2007-04-19 19:17:13 by Unknown
 ==========================================================
 This signifies the ability to naturally sneak in the outdoors.
 ==See also==
-UD-sneak, squerrikssneakyways, sneak
+UD-sneak, squerriks sneaky ways, sneak
 #0
 
 Overlord
@@ -16536,7 +16534,7 @@ if the text being displayed is small enough or you have set your screen
 size large enough, you will be able to see the entire text in one
 continuous stream. You may set your screen size by using the
 "toggle screensize" option.
-	See also:togglescreensize
+	See also:toggle screen size
 #0
 
 Paladin
@@ -16841,7 +16839,7 @@ followed when petitioning:
 * Do not inquire if gods are online. Describe your problem in details
 so they can come back to it later when they have time.
 ==See also==
-gods, togglepetition, website, forums, bug, idea, typo, tell
+gods, toggle petition, website, forums, bug, idea, typo, tell
 The following help topics also matched your search:
  Togglepetition
 #0
@@ -17084,7 +17082,7 @@ Poison - Last Edited: 2007-04-19 19:17:14 by Unknown
 Casting "Poison" on a victim will cause them to suffer slight damage every
 hour and heal more slowly than usual.
 NOTE: The spell "Remove Poison" neutralizes the poison, magical or not.
-	See also:removepoison
+	See also:remove poison
 The following help topics also matched your search:
  Apply Poison
  Remove Poison
@@ -17457,7 +17455,7 @@ This spell permanently blind a victim with less than certain amount of
 life force, with the amount determined by the spellcaster"s
 proficiency. The blindness can only be removed via a "Cure Blind" or more
 powerful healing spell.
-	See also:Cure Blind|cure blind ,Full Heal|full heal ,blindness
+	See also:Cure Blind ,Full Heal ,blindness
 #0
 
 Power word kill
@@ -17559,7 +17557,7 @@ Preserve - Last Edited: 2007-04-19 19:17:14 by Unknown
 * Duration:       Permanent
 * Type of spell:  Generic
 This allows the caster to extend the process of decay in a corpse.
-	See also:masspreserve ,embalm
+	See also:mass preserve ,embalm
 The following help topics also matched your search:
  Mass Preserve
 #0
@@ -17613,7 +17611,7 @@ Prismatic cube - Last Edited: 2013-04-24 17:49:19 by targ
 "Prismatic Cube" raises walls which cover all exits of the room that the
 caster is in. Each wall has a random effect if touched, similar to that of
 the spell "Prismatic Spray".
-See also:prismaticspray
+See also:prismatic spray
 #0
 
 Prismatic Ray
@@ -17626,7 +17624,7 @@ Prismatic Ray - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:	Generic
 "Prismatic Ray" sends a powerful shaft of magic towards the victim,
 accompanied by two random beams similar to the spell "Prismatic Spray".
-	See also:prismaticspray ,prismaticcube
+	See also:prismatic spray ,prismatic cube
 #0
 
 Prismatic Spray
@@ -17649,7 +17647,7 @@ of beam stands for a different effect:
         violet          "Dispel Magic"
         azure           "Blindness"
 If there is no color effect, then the beam misses.
-	See also:minorparalysis ,dispelmagic
+	See also:minor paralysis ,dispel magic
 #0
 
 Project
@@ -18130,7 +18128,7 @@ Pythonsting - Last Edited: 2007-04-19 19:17:14 by Unknown
 * Type of spell:  Animal
 This spell causes a poisonous python to appear for a brief second, biting
 the victim (doing minor damage) and possibly poisoning the victim.
-	See also:greaterpythonsting
+	See also:greater pythonsting
 The following help topics also matched your search:
  Greater Pythonsting
 #0
@@ -18142,7 +18140,7 @@ This skill is automatic and gives you an extra attack for each combat
 round, on top of the extra attacks you already get from triple attack. The
 likelihood of the extra attack is dependent upon your proficiency.
 ==See also==
-Double Attack|double attack ,Triple Attack|triple attack
+Double Attack ,Triple Attack
 #0
 
 Quaff
@@ -18320,7 +18318,7 @@ details will be revealed as they unfold.  For a detailed list of which races are
 sides, look in the help under Races.
 ==See also==
 * Multiplaying
-* Punishment
+* Punish
 * Races
 * Robots
 * Rules
@@ -18359,7 +18357,7 @@ READ HELP RULES
 and
 READ HELP RAIDABLE
 ==See also==
-* Punishment
+* Punish
 * Racewars
 * Robots
 The following help topics also matched your search:
@@ -18441,7 +18439,7 @@ Raise Spectre - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Summoning
 "Raise Spectre" recalls the soul of the slain to their corpse, creating a
 spectre. Spectres by nature are rogues, and they are naturally invisible.
-	See also:masspreserve ,sensefollower ,order ,pets ,preserve
+	See also:mass preserve ,sense follower ,order ,pets ,preserve
 #0
 
 Raise Vampire
@@ -18712,7 +18710,7 @@ Ravenflight - Last Edited: 2007-04-19 19:17:14 by Unknown
 * Type of spell:  Animal
 This spell grants the victim the ability to fly like a raven, allowing him
 to fly over water, ground and through the mid-air with relative ease.
-	See also:greaterravenflight
+	See also:greater ravenflight
 The following help topics also matched your search:
  Greater Ravenflight
 #0
@@ -19300,7 +19298,7 @@ Reveal Spirit Essence - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Duration:       Instantaneous
 * Type of spell:  Spiritual
 This spell reveals your target"s alignment to you.
-	See also:detectgood ,detectevil
+	See also:detect good ,detect evil
 #0
 
 Reveal True Form
@@ -19645,7 +19643,7 @@ Players are no longer required to drag artifacts around from character to charac
 Players are NOT permitted to move equipment from the evil side to the good side and
 vice versa. This is mentioned TWICE in the rules!
 ==See also==
-Artifact, Punishment, Racewars, Robots, Cheater
+Artifact, Punish, Racewars, Robots, Cheater
 The following help topics also matched your search:
  Old rules
 #0
@@ -19731,7 +19729,7 @@ had the last time you saved. It is a good idea to manually save your
 character often, especially if you have recently leveled, potioned or
 fragged. Your character is autosaved periodically by the MUD itself, but
 this is a timed event and may not pick up your more recent changes.
-	See also:togglesavenotify
+	See also:toggle save notify
 The following help topics also matched your search:
  Save Log
  Toggle Savenotify
@@ -20166,7 +20164,7 @@ Shadow Gate - Last Edited: 2007-04-20 14:02:09 by Unknown
 * Type of spell:  Teleportation
 "Shadow Gate" opens a rift between the caster and his target. This allows
 directed teleportation of large numbers of people between those locations.
-	See also:dispelmagic ,moonwell ,etherportal ,wormhole
+	See also:dispel magic ,moonwell ,etherportal ,wormhole
 #0
 
 Shadow Merging
@@ -20243,7 +20241,7 @@ Shadow Travel - Last Edited: 2017-09-19 00:23:18 by lohrr
 "Shadow Travel" transforms the caster and allows them to instantly
 travel using shadows to any player or mob within a distance-specific
 area, distance is dependant on the proficiency of the caster.
-See also:spiritjump ,dimensiondoor
+See also:spirit jump ,dimension door
 #0
 
 Shadow Vision
@@ -20399,7 +20397,7 @@ Shaman Spell Knowledge - Last Edited: 2007-04-20 14:02:09 by Unknown
 ====================================================================
 This lets you recognize and identify shaman-type spells as they are
 being cast by others.
-	See also:sorcerousspellknowledge ,clericalspellknowledge
+	See also:sorcerous spell knowledge ,clerical spell knowledge
 #0
 
 Shapechange
@@ -21086,7 +21084,7 @@ particular zone. If you are on the world map, the message will only be
 heard by those on that particular continent. In order to hear shouts, you
 must be conscious and have shout toggled on.
 ==See also==
-toggleshout, gsay, project
+toggle shout, gsay, project
 The following help topics also matched your search:
  Godgshout
  Toggleshout
@@ -21697,7 +21695,7 @@ sneaking with "sneak off"
 * Outdoor Sneak
 * UD-sneak
 * Hide
-* squerrikssneakyways
+* squerriks sneaky ways
 * sneak-eq
 The following help topics also matched your search:
  Outdoor Sneak
@@ -22423,7 +22421,7 @@ This skill lets you recognize and identify sorcerous-type spells as they
 are being cast by others. As you become more proficient in the category,
 you will recognize more spells.
 ==See also==
-clericalspellknowledge, shamanspellknowledge
+clerical spell knowledge, shaman spell knowledge
 #0
 
 Soul disturbance
@@ -22487,7 +22485,7 @@ soulshield provides additional protection against magical attacks for
 paladin classed characters.
 This spell requires an alignment of (-)950.
 ==See also==
-dispelgood, dispelevil, holyword, unholyword, lesser sanctuary, fireshield, coldshield, cleric, paladin
+dispel good, dispel evil, holy word, unholy word, lesser sanctuary, fireshield, coldshield, cleric, paladin
 #0
 
 Spacial Focus
@@ -22499,7 +22497,7 @@ also learned more ways to sustain their wormholes for longer periods,
 therefore they can handle a greater volume of travelers for a longer period
 of time.
 ==See also==
-wormhole ,Dimension Door|dimension door
+wormhole ,Dimension Door
 #0
 
 Spam
@@ -23258,7 +23256,6 @@ low charisma and limited magical power.
 * Races
 * Orc
 * Ultravision
-* Orogs
 ==Class list==
 No classes available.
 ==Racial Statistics==
@@ -24357,3 +24354,1024 @@ or other ailments outside those handled by these cures.
 Usage: cast 'mass purification'
 
 See also: Remove Poison, Cure Blind, Cure Disease
+#0
+
+Acc
+Acc - Last Edited: 2027-01-01
+=============================
+Syntax: acc <message>
+Speaks to everyone in your guild and in the guild allied with yours. Without
+an alliance, the message goes to your own guild as if you had used gcc.
+Members on parole do not hear it.
+==See also==
+Alliance, Gcc, Guild
+#0
+
+Alliance
+Alliance - Last Edited: 2027-01-01
+==================================
+Syntax: alliance
+        alliance propose <leader>
+        alliance accept <leader>
+        alliance revoke
+        alliance sever confirm
+Forges or breaks an alliance between two guilds. Only guild leaders may use
+it. With no argument it names the guild yours is allied with. 'alliance
+revoke' takes back a proposal that has not been accepted.
+Both leaders must be in the same room and on the same side of the racewar. A
+guild may have only one alliance at a time, and needs enough prestige to
+propose one.
+==See also==
+Acc, Guild, Prestige
+#0
+
+Aura of Spell Protection
+Aura of Spell Protection - Last Edited: 2027-01-01
+==================================================
+Syntax:         innate aura of spell protection
+* Area of effect: <all group members>
+* Aggressive:     No
+* Cumulative:     No
+* Duration:       While near the one radiating it
+* Type of spell:  Protection
+This aura shields the group against spells. Spell damage taken is reduced by
+one percent for every two levels of the one radiating it, less 3 percent.
+Only one aura may be radiated at a time. Raising a new one ends the last.
+Clerics of the Holyman path may radiate this aura.
+==See also==
+Holyman, Paladin auras, Aura of Protection
+#0
+
+Beep
+Beep - Last Edited: 2027-01-01
+==============================
+Syntax: beep <player>
+Sounds the bell of another player's terminal. It does not work underwater, in
+wraithform or while you are silenced. If you have toggled beep off, you can
+neither send beeps nor use this command.
+==See also==
+Toggle, Say
+#0
+
+Blood
+Blood - Last Edited: 2027-01-01
+===============================
+Syntax: blood
+Shows two bonuses earned by killing, and how long each has left. The first is
+bonus experience on kills. The second is bloodlust, a damage bonus that counts
+only against mobs.
+==See also==
+Experience
+#0
+
+Boon
+Boon - Last Edited: 2027-01-01
+==============================
+Syntax: boon
+        boon list
+        boon shop
+        boon shop stats <attribute>
+Boons are tasks that reward you with a bonus when you complete them. Each boon
+shows what must be done, what it gives and how long it lasts.
+'boon' alone, or 'boon list', shows the boons that are active now. 'boon shop'
+shows your shop points and stat points. A stat point raises the attribute you
+name by one, up to 100.
+Example: boon shop stats str
+==See also==
+Epic, Experience
+#0
+
+Consume
+Consume - Last Edited: 2027-01-01
+=================================
+Syntax: consume <victim>
+Tears the rotting flesh from a victim who suffers from your decaying flesh
+prayer. Each layer of decay harms the victim, heals you and returns a prayer
+to your mind. The decay ends when you are done.
+Only Anti-Paladins of the Violator path can do this.
+==See also==
+Violator, Decaying Flesh
+#0
+
+Controller
+Controller - Last Edited: 2027-01-01
+====================================
+The Controller narrows his conjuring to humanoid beings. He cannot learn to
+summon anything else.
+A Summoner of level 30 may take this path from a Summoner teacher.
+==See also==
+Summoner
+==Allowed races==
+* Human, Orc, Grey Elf, Tiefling, Drow Elf, Gnome, Kobold, Halfling, Goblin,
+Githzerai, Githyanki
+==Innate abilities==
+*speedy (obtained at level 30)
+'*' Designates passive ability.
+==Skills==
+None.
+==Spells==
+5th Circle: contain being
+#0
+
+Cover
+Cover - Last Edited: 2027-01-01
+===============================
+Syntax: cover
+Hides you from those who fly above. Cities and forests nearly always offer
+cover, hills, mountains and swamps usually do, and open fields, deserts and
+snow seldom do. There is next to none on water.
+You cannot take cover indoors, while flying or while riding.
+==See also==
+Hide, Fly
+#0
+
+Dice
+Dice - Last Edited: 2027-01-01
+==============================
+Syntax: dice <number> <sides>
+Rolls up to 5 dice with up to 100 sides each. Everyone in the room sees the
+results.
+Example: dice 2 6
+==See also==
+Roll
+#0
+
+Dismiss
+Dismiss - Last Edited: 2027-01-01
+=================================
+Syntax: dismiss
+        dismiss <pet>
+Sends your pets away for good. With no argument, every pet following you is
+dismissed.
+A Bard can dismiss only the creatures called by song.
+==See also==
+Pets, Order
+#0
+
+Divineclaim
+Divineclaim - Last Edited: 2027-01-01
+=====================================
+Syntax: divineclaim list
+        divineclaim summon <number>
+        divineclaim dismiss <number>
+Lists the rewards the gods have granted your account, and summons or dismisses
+one of them. The list shows which are ready, which are still recovering and
+when each expires.
+==See also==
+Account
+#0
+
+Donate
+Donate - Last Edited: 2027-01-01
+================================
+Syntax: donate <item>
+        donate all
+        donate all.<keyword>
+Drops equipment into the donation well for others to use. You must stand in
+the room with the well.
+The well does not take cursed items, artifacts, food, trash, corpses, or
+containers with something in them.
+==See also==
+Give, Drop
+#0
+
+Dragon Hunter
+Dragon Hunter - Last Edited: 2027-01-01
+=======================================
+The Dragon Hunter stalks his prey from dragonback. His dragon roar weakens
+those who hear it more than another Dragoon's would, and can send foes
+fleeing. Animae cicatrix also raises his maximum agility, and ophidian eyes
+let him see through illusions.
+He may use items made for Rangers or Mercenaries.
+A Dragoon of level 30 may take this path from a Ranger or Mercenary teacher.
+==See also==
+Dragoon, Dragon Roar
+==Allowed races==
+* Human, Orc, Grey Elf, Tiefling, Drow Elf
+==Innate abilities==
+None.
+==Skills==
+1st Level: 1h piercing
+26th Level: track
+30th Level: dual wield
+31st Level: blade barrage
+46th Level: crippling strike, triple attack
+==Spells==
+8th Circle: sanguinis ignis
+9th Circle: vivernae concordia
+#0
+
+Dragon Lancer
+Dragon Lancer - Last Edited: 2027-01-01
+=======================================
+The Dragon Lancer is the knight among Dragoons, and strikes in melee with a
+warrior's accuracy. His dragon strike does double damage and can knock down a
+foe one size larger as readily as one his own size. Animae cicatrix also
+raises his maximum strength, and ophidian eyes show him the auras of good and
+evil.
+He may use items made for Paladins or Anti-Paladins.
+A Dragoon of level 30 may take this path from a Paladin or Anti-Paladin
+teacher.
+==See also==
+Dragoon, Dragon Strike
+==Allowed races==
+* Human, Orc, Tiefling, Githzerai, Githyanki
+==Innate abilities==
+None.
+==Skills==
+1st Level: 1h flaying
+21st Level: flank
+30th Level: shield block
+41st Level: lance charge
+46th Level: skewer
+==Spells==
+4th Circle: lancea cineralae
+8th Circle: sanctum draconis
+9th Circle: ritus draconum
+#0
+
+Dragon Priest
+Dragon Priest - Last Edited: 2027-01-01
+=======================================
+The Dragon Priest is the priest among Dragoons. Animae cicatrix also raises
+his maximum wisdom, and ophidian eyes let him see through illusions and notice
+magical objects.
+He may use items made for Shamans or Druids.
+A Dragoon of level 30 may take this path from a Shaman or Druid teacher.
+==See also==
+Dragoon
+==Allowed races==
+* Grey Elf, Tiefling, Drow Elf, Githzerai, Githyanki
+==Innate abilities==
+None.
+==Skills==
+1st Level: 1h bludgeon
+41st Level: concentration
+==Spells==
+4th Circle: simulacrum anguis
+8th Circle: igneus vitae
+9th Circle: pactum serpentis
+#0
+
+Earth Reaver
+Earth Reaver - Last Edited: 2027-01-01
+======================================
+The Earth Reaver draws on stone and acid, and fights with bludgeons.
+Kanchelsis fury comes to him somewhat weaker than to other Reavers.
+A Reaver of level 30 may take this path from a Reaver teacher.
+==See also==
+Reaver
+==Allowed races==
+* Orc, Duergar Dwarf, Drider, Tiefling, Drow Elf, Goblin, Githyanki
+==Innate abilities==
+ stone skin (obtained at level 36)
+'*' Designates passive ability.
+==Skills==
+30th Level: 1h bludgeon
+53rd Level: 2h bludgeon
+==Spells==
+5th Circle: acid blast
+7th Circle: stone skin
+8th Circle: earthen grasp
+10th Circle: acidimmolate
+11th Circle: girilals granite hammer
+12th Circle: ileshs smashing fury
+#0
+
+Empty
+Empty - Last Edited: 2027-01-01
+===============================
+Syntax: empty <container1> <container2>
+Moves everything in the first container into the second. Both must be open,
+and may be carried or in the room.
+==See also==
+Put, Get
+#0
+
+Enhance
+Enhance - Last Edited: 2027-01-01
+=================================
+Syntax: enhance <item> <material item>
+Turns an item you carry into a better one for the same body slot. The material
+item is used up, the result is random, and it costs platinum. Luck improves
+the result.
+The material must be worth nearly as much as the item or more. Higher levels
+can enhance better items. Weapons can only be enhanced with other weapons.
+Using a magical essence as the material adds to one attribute of the item
+instead of replacing it.
+Artifacts, store bought items, soulbound items, food, potions, keys, wands and
+treasure cannot be used, and neither can items with powerful magical effects.
+==See also==
+Salvage, Refine, Craft
+#0
+
+Epic skill cost
+Epic skill cost - Last Edited: 2027-01-01
+=========================================
+Each epic skill is bought from its teacher in steps of 10%, from 0 up to 100.
+Each step costs epic points and platinum, and later steps cost more. Platinum
+is rounded up.
+The first column is the cost of the first step. Total is the cost of going
+from 0 to 100. If only your secondary class can learn the skill, epic points
+cost twice as much and platinum three times as much.
+
+Skill                        First 10%          Total
+Advanced Meditation          75 ep, 500 p       1650 ep, 11,000 p
+Anatomy                      75 ep, 500 p       1650 ep, 11,000 p
+Chant Mastery                225 ep, 1,500 p    4950 ep, 33,000 p
+Devastating Critical         225 ep, 1,500 p    4950 ep, 33,000 p
+Devotion                     300 ep, 2,000 p    6600 ep, 44,000 p
+Empower Song                 150 ep, 1,000 p    3300 ep, 22,000 p
+Encrust                      600 ep, 4,000 p    13200 ep, 88,000 p
+Epic Agility                 150 ep, 1,000 p    3300 ep, 22,000 p
+Epic Charisma                150 ep, 1,000 p    3300 ep, 22,000 p
+Epic Constitution            150 ep, 1,000 p    3300 ep, 22,000 p
+Epic Dexterity               150 ep, 1,000 p    3300 ep, 22,000 p
+Epic Intelligence            150 ep, 1,000 p    3300 ep, 22,000 p
+Epic Luck                    150 ep, 1,000 p    3300 ep, 22,000 p
+Epic Power                   150 ep, 1,000 p    3300 ep, 22,000 p
+Epic Strength                150 ep, 1,000 p    3300 ep, 22,000 p
+Epic Warding Faith           300 ep, 40 p       6600 ep, 880 p
+Epic Wisdom                  150 ep, 1,000 p    3300 ep, 22,000 p
+Expert Parry                 600 ep, 4,000 p    13200 ep, 88,000 p
+Expert Riposte               600 ep, 4,000 p    13200 ep, 88,000 p
+Fix                          150 ep, 1,000 p    3300 ep, 22,000 p
+Improved Endurance           300 ep, 2,000 p    6600 ep, 44,000 p
+Improved Listen              150 ep, 1,000 p    3300 ep, 22,000 p
+Improved Shield Combat       150 ep, 1,000 p    3300 ep, 22,000 p
+Improved Track               150 ep, 1,000 p    3300 ep, 22,000 p
+Improved Two Weapon Fighting 300 ep, 2,000 p    6600 ep, 44,000 p
+Indomitable Rage             30 ep, 200 p       660 ep, 4,400 p
+Infuse Life                  150 ep, 1,000 p    3300 ep, 22,000 p
+Infuse Magical Device        300 ep, 2,000 p    6600 ep, 44,000 p
+Jin Touch                    225 ep, 1,500 p    4950 ep, 33,000 p
+Ki Strike                    300 ep, 2,000 p    6600 ep, 44,000 p
+Natures Ruin                 225 ep, 1,500 p    4950 ep, 33,000 p
+Natures Sanctity             225 ep, 1,500 p    4950 ep, 33,000 p
+Scribe Mastery               45 ep, 300 p       990 ep, 6,600 p
+Shield Combat                30 ep, 200 p       660 ep, 4,400 p
+Ship Damage Control          240 ep, 16,000 p   5280 ep, 352,000 p
+Silent Spell                 150 ep, 1,000 p    3300 ep, 22,000 p
+Smelt                        150 ep, 100 p      3300 ep, 2,200 p
+Sneaky Strike                300 ep, 2,000 p    6600 ep, 44,000 p
+Spatial Focus                300 ep, 2,000 p    6600 ep, 44,000 p
+Spell Penetration            600 ep, 4,000 p    13200 ep, 88,000 p
+Summon Blizzard              150 ep, 1,000 p    3300 ep, 22,000 p
+Summon Familiar              150 ep, 1,000 p    3300 ep, 22,000 p
+Totemic Mastery              225 ep, 1,500 p    4950 ep, 33,000 p
+Toughness                    150 ep, 1,000 p    3300 ep, 22,000 p
+Two Weapon Fighting          75 ep, 500 p       1650 ep, 11,000 p
+
+Training starts at level 56. Ask the teacher about a skill to see the exact
+cost of your next step.
+==See also==
+Epic skills, Epic
+#0
+
+Fish
+Fish - Last Edited: 2027-01-01
+==============================
+Syntax: fish
+Casts your line. You need the fishing skill, a fishing pole in hand and water
+in the room. You must be standing. A higher skill shortens the wait.
+==See also==
+Fishing, Fishing pole
+#0
+
+Fraglist
+Fraglist - Last Edited: 2027-01-01
+==================================
+Syntax: fraglist
+        fraglist <side, race or class>
+Shows the players with the most and the fewest frags. Add goodie, evil or
+undead, or the name of a race or class, to see only those.
+Example: fraglist evil
+==See also==
+Frag
+#0
+
+Gather
+Gather - Last Edited: 2027-01-01
+================================
+Syntax: gather
+        gather <corpse>
+Picks up the arrows you have shot and puts them in the quiver you are wearing.
+With no argument it takes those on the ground. Name a corpse to take those
+inside it. Arrows shot by others are left alone.
+==See also==
+Archery, Fire
+#0
+
+Ice Reaver
+Ice Reaver - Last Edited: 2027-01-01
+====================================
+The Ice Reaver draws on the cold, and fights with bludgeons. His combat rounds
+are a little slower while he wields a two-handed bludgeon.
+A Reaver of level 30 may take this path from a Reaver teacher.
+==See also==
+Reaver
+==Allowed races==
+* Orc, Drider, Tiefling, Drow Elf, Goblin, Githyanki
+==Innate abilities==
+None.
+==Skills==
+30th Level: 1h bludgeon
+53rd Level: 2h bludgeon
+==Spells==
+4th Circle: frost bolt
+6th Circle: coldshield
+8th Circle: cold snap
+10th Circle: ice storm
+11th Circle: thryms icerazor
+12th Circle: kostchtchies chilling implosion
+#0
+
+Inquisitor
+Inquisitor - Last Edited: 2027-01-01
+====================================
+The command aura an Inquisitor gives his group as its leader also raises
+maximum constitution.
+No race can choose this path at present.
+==See also==
+Avenger, Command aura
+==Allowed races==
+None at present.
+==Innate abilities==
+None.
+==Skills==
+None.
+==Spells==
+None.
+#0
+
+Mail
+Mail - Last Edited: 2027-01-01
+==============================
+Syntax: mail
+        mail <player>
+Sends and collects letters at a postmaster. With no argument you receive the
+mail waiting for you. Name a player to write to them. Save the letter with /s,
+or type /h for help.
+You must be level 2 to send mail, and each letter costs 1 gold and 5 silver.
+==See also==
+Say
+#0
+
+Mapglyphs
+Mapglyphs - Last Edited: 2027-01-01
+===================================
+Syntax: mapglyphs
+        mapglyphs <preset>
+        mapglyphs <terrain> <symbols>
+        mapglyphs <terrain>
+Changes the symbols used to draw the map. With no argument it lists every
+terrain and its present symbol. Naming a terrain without a symbol resets that
+terrain.
+'mapglyphs ascii' returns the whole map to its plain symbols.
+==See also==
+Map, Toggle
+#0
+
+Medium
+Medium - Last Edited: 2027-01-01
+================================
+The Medium is one of the paths of the Theurgist.
+No race can choose this path at present.
+==See also==
+Theurgist
+==Allowed races==
+None at present.
+==Innate abilities==
+*requiem (obtained at level 41)
+ summon host (obtained at level 31)
+'*' Designates passive ability.
+==Skills==
+None.
+==Spells==
+4th Circle: return soul
+9th Circle: create golem, taint
+#0
+
+Mentalist
+Mentalist - Last Edited: 2027-01-01
+===================================
+The Mentalist narrows his conjuring to elementals. He cannot learn to summon
+anything else.
+A Summoner of level 30 may take this path from a Summoner teacher.
+==See also==
+Summoner
+==Allowed races==
+* Human, Orc, Grey Elf, Tiefling, Drow Elf, Gnome, Kobold, Halfling, Goblin,
+Githzerai, Githyanki
+==Innate abilities==
+*protection from cold (obtained at level 30)
+*protection from fire (obtained at level 30)
+'*' Designates passive ability.
+==Skills==
+None.
+==Spells==
+5th Circle: contain being
+9th Circle: immolate
+10th Circle: elemental aura
+#0
+
+Namedreport
+Namedreport - Last Edited: 2027-01-01
+=====================================
+Syntax: namedreport
+Lists the spells granted by wearing a set of named equipment from one zone,
+and how many pieces each needs. Wearing more than the required number raises
+the level at which the spell is cast.
+Sets from zones not on the list still grant hitpoints.
+==See also==
+Random equipment
+#0
+
+Naturalist
+Naturalist - Last Edited: 2027-01-01
+====================================
+The Naturalist narrows his conjuring to animals and plants. He cannot learn to
+summon anything else.
+A Summoner of level 30 may take this path from a Summoner teacher.
+==See also==
+Summoner
+==Allowed races==
+* Human, Orc, Grey Elf, Tiefling, Drow Elf, Gnome, Kobold, Halfling, Goblin,
+Githzerai, Githyanki
+==Innate abilities==
+*regeneration (obtained at level 30)
+ stone skin (obtained at level 30)
+*living stone (obtained at level 30)
+'*' Designates passive ability.
+==Skills==
+None.
+==Spells==
+5th Circle: contain being
+9th Circle: acidimmolate
+#0
+
+Nexus
+Nexus - Last Edited: 2027-01-01
+===============================
+Syntax: nexus
+Lists the nexus stones held by good and by evil. Stones not on the list are
+neutral.
+==See also==
+Racewars
+#0
+
+Offensive
+Offensive - Last Edited: 2027-01-01
+===================================
+Syntax: offensive
+        offensive off
+'offensive off' makes all your attacks fail, so you can stand in a fight
+without doing harm. Type 'offensive' alone to fight normally again.
+==See also==
+Kill, Flee
+#0
+
+Poll
+Poll - Last Edited: 2027-01-01
+==============================
+Syntax: poll list
+        poll view <number>
+        poll vote <number> <option>
+        poll results <number>
+Shows the polls set up by the gods and lets you vote in them. Some polls let
+you choose more than one option; separate them with commas and no spaces.
+You must be level 30. Each account has one vote in each poll.
+==See also==
+Petition
+#0
+
+Prestige
+Prestige - Last Edited: 2027-01-01
+==================================
+Syntax: prestige
+Lists the guilds known for their prestige, the most famous first. Guilds with
+little prestige are not shown.
+==See also==
+Guild, Alliance
+#0
+
+Protocol
+Protocol - Last Edited: 2027-01-01
+==================================
+Syntax: protocol
+Shows how you are connected to the game: the type of connection, and whether
+compression (MCCP) and GMCP are in use.
+==See also==
+Toggle
+#0
+
+Refine
+Refine - Last Edited: 2027-01-01
+================================
+Syntax: refine <salvaged material>
+Melts two pieces of the same salvaged material into one of the next higher
+quality. You must carry both pieces and exactly one piece of mined ore.
+Without the ore it costs 50 platinum.
+The attempt can fail, and the materials are then lost. Better ore improves the
+chance.
+==See also==
+Salvage, Enhance, Mine
+#0
+
+Relic
+Relic - Last Edited: 2027-01-01
+===============================
+Syntax: relic
+Shows the relic points of the good, evil and undead races, in total and since
+the last boot.
+==See also==
+Racewars
+#0
+
+Reply
+Reply - Last Edited: 2027-01-01
+===============================
+Syntax: reply <message>
+Answers the last player who sent you a tell.
+==See also==
+Say
+#0
+
+Report
+Report - Last Edited: 2027-01-01
+================================
+Syntax: report
+        report <player>
+Tells the room your present and maximum hitpoints and movement points.
+Psionicists and Mindflayers also report mana. Name a player to tell only them.
+==See also==
+Score, Say
+#0
+
+Rogue Assassin
+Rogue Assassin - Last Edited: 2027-01-01
+========================================
+The Assassin path of the Rogue. His sneaky strike may be followed by a stab
+that leaves the victim bleeding, and with a second backstabbing weapon his
+backstab may strike with both.
+A Rogue of level 30 may take this path from a Rogue teacher.
+==See also==
+Rogue, Backstab, Sneaky Strike, Assassin
+==Allowed races==
+* Human, Orc, Mountain Dwarf, Duergar Dwarf, Barbarian, Troll, Grey Elf,
+Tiefling, Drow Elf, Halfling, Goblin, Githyanki
+==Innate abilities==
+*two daggers
+'*' Designates passive ability.
+==Skills==
+1st Level: 1h piercing, appraise, awareness, backstab, blindfighting, carve,
+circle, double attack, dual wield, hide, parry, track
+30th Level: ambush, apply poison, disguise, garrote, mixpoison
+35th Level: spinal tap
+45th Level: control flee
+46th Level: critical shot, cursed arrows
+51st Level: critical stab
+==Spells==
+None.
+#0
+
+Rogue Thief
+Rogue Thief - Last Edited: 2027-01-01
+=====================================
+The Thief path of the Rogue. Above level 35 his sneak always succeeds, and
+with hide above 90 he slips into the shadows without delay. He steals with a
+better chance than other Rogues, and his sneaky strike may blind a player.
+His one-handed slashing skill counts only with short swords.
+A Rogue of level 30 may take this path from a Rogue teacher.
+==See also==
+Rogue, Sneak, Hide, Steal, Thief
+==Allowed races==
+* Human, Orc, Mountain Dwarf, Duergar Dwarf, Barbarian, Troll, Grey Elf,
+Tiefling, Drow Elf, Halfling, Goblin, Githyanki
+==Innate abilities==
+*rapier and dirk
+*sneak
+*wall climbing (obtained at level 56)
+'*' Designates passive ability.
+==Skills==
+1st Level: backstab, circle, dirt toss, dual wield, hide, pick lock, slip,
+sneak, steal
+16th Level: trip
+25th Level: shield block
+30th Level: 1h slashing, disguise, listen
+41st Level: shadowstep
+46th Level: enchant arrows, evade, point blank shot
+51st Level: hamstring, trap
+52nd Level: quick step
+54th Level: vicious attack
+==Spells==
+None.
+#0
+
+Ruiner
+Ruiner - Last Edited: 2027-01-01
+================================
+The Ruiner turns the death of nature into destruction. His flame sphere,
+blight, horrid wilting, implosion and firelance do 12% more damage before
+other modifiers.
+A Blighter of level 30 may take this path from a Blighter teacher.
+==See also==
+Blighter
+==Allowed races==
+* Orc, Duergar Dwarf, Drider, Drow Elf, Goblin, Githyanki
+==Innate abilities==
+None.
+==Skills==
+None.
+==Spells==
+6th Circle: doom blade
+10th Circle: magma burst
+#0
+
+Scourge
+Scourge - Last Edited: 2027-01-01
+=================================
+The Scourge feeds on the life of the land. His blight does 12% more damage
+before other modifiers. The first wave of his drain nature heals 50 points
+more, and each later wave heals half as much as the one before it. His sap
+nature restores movement faster and lasts longer.
+A Blighter of level 30 may take this path from a Blighter teacher.
+==See also==
+Blighter, Blight, Drain nature, Sap nature
+==Allowed races==
+* Orc, Duergar Dwarf, Drider, Drow Elf, Goblin, Githyanki
+==Innate abilities==
+None.
+==Skills==
+None.
+==Spells==
+8th Circle: entangle, spore cloud
+10th Circle: obscuring mist
+11th Circle: shambler
+#0
+
+Shadow Archer
+Shadow Archer - Last Edited: 2027-01-01
+=======================================
+The Shadow Archer looses arrows faster than others, and faster still as he
+grows in level.
+No race can choose this path at present.
+==See also==
+Rogue, Archery, Shadow Archery
+==Allowed races==
+None at present.
+==Innate abilities==
+None.
+==Skills==
+1st Level: ranged weapons
+30th Level: enchant arrows
+36th Level: point blank shot
+41st Level: critical shot
+46th Level: arc, expeditious retreat
+51st Level: cursed arrows, shadow archery
+==Spells==
+None.
+#0
+
+Shadowlord
+Shadowlord - Last Edited: 2027-01-01
+====================================
+The command aura a Shadowlord gives his group as its leader also raises
+maximum agility.
+No race can choose this path at present.
+==See also==
+Dreadlord, Command aura
+==Allowed races==
+None at present.
+==Innate abilities==
+*frightening presence (obtained at level 46)
+ fade (obtained at level 51)
+'*' Designates passive ability.
+==Skills==
+30th Level: shadow movement
+==Spells==
+None.
+#0
+
+Ship npcs
+Ship npcs - Last Edited: 2027-01-01
+===================================
+Pirates and hunters roam the open sea. While your ship is under way with no
+target locked, there is a small chance at any moment that an NPC ship appears
+about 45 squares off your bow and sails straight at you. Sloops and yachts are
+never ambushed, and nobody is while the ocean is at war.
+Merchant ships are ambushed at most once per trip. The count resets when you
+dock. The bigger your hull and the more frags your ship has, the tougher the
+attacker. Warships are noticed less often, but what finds them is a hunter.
+The captain of an NPC ship carries the key to the treasure chest aboard. A
+diplomat's flag makes ambushes much rarer, and a pirate that attacks a ship
+flying one carries no mind blast cannon.
+Cyric's Revenge, a demon ship, hunts the seas on its own.
+==See also==
+Ship, Ship Weapons
+#0
+
+Ship Weapons
+Ship Weapons - Last Edited: 2027-01-01
+======================================
+At a shipwright, 'list weapons' shows every weapon with its price, weight,
+ammunition, range and damage, and which ones your ship can use.
+A weapon covers only the side it is mounted on, so mount weapons on every side
+you expect to fight from. Each weapon also has a shortest and a longest range,
+and cannot hit outside them.
+Some weapons are sold only to a ship with enough frags or a skilled enough gun
+crew; either one will do. A ship can carry only one capital item, whether it
+is a weapon or a piece of equipment.
+A mind blast does no damage, but stuns everyone aboard the target for a short
+time if it hits from close enough.
+Weapons run out of ammunition and are reloaded at a dock.
+==See also==
+Ship, Ship npcs
+#0
+
+Soulbind
+Soulbind - Last Edited: 2027-01-01
+==================================
+Syntax: soulbind <item>
+        soulbind
+Binds one item to your soul. If you lose it, type 'soulbind' to call it back.
+It must be earned with a great many frags, and a character may bind only one
+item. Artifacts, store bought items, containers, potions, wands, keys, food
+and treasure cannot be bound.
+==See also==
+Frag, Artifacts
+#0
+
+Spells
+Spells - Last Edited: 2027-01-01
+================================
+Syntax: spells
+Shows every spell your class and specialization can learn, grouped by circle.
+Spells above your highest circle are dimmed. If you use a spellbook, each
+spell written in a book you carry is marked.
+The list shows what you can learn. It does not show what you have memorized or
+prayed for.
+==See also==
+Memorize, Scribe, Specialization
+#0
+
+Storm Bringer
+Storm Bringer - Last Edited: 2027-01-01
+=======================================
+The Storm Bringer turns the skies against his foes. His acid rain burns harder
+with every wave.
+A Blighter of level 30 may take this path from a Blighter teacher.
+==See also==
+Blighter, Acid Rain
+==Allowed races==
+* Orc, Duergar Dwarf, Drider, Drow Elf, Goblin, Githyanki
+==Innate abilities==
+None.
+==Skills==
+None.
+==Spells==
+7th Circle: call lightning
+10th Circle: squall
+11th Circle: blood to stone
+#0
+
+Suicide
+Suicide - Last Edited: 2027-01-01
+=================================
+Syntax: suicide
+Kills your character, after asking you to confirm. This is a real death. You
+cannot do it while asleep, bound or jailed, or shortly after player combat.
+Those who do it again and again are caged.
+==See also==
+Death
+#0
+
+Surname
+Surname - Last Edited: 2027-01-01
+=================================
+Syntax: surname
+        surname <number or name>
+With no argument, lists the titles you have earned. Choose one to wear it
+after your name. 'surname 1' uses the feudal rank you hold from your
+leaderboard points.
+Some achievements grant further surnames.
+==See also==
+Achievements, Title
+#0
+
+Tempest Magus
+Tempest Magus - Last Edited: 2027-01-01
+=======================================
+The Tempest Magus commands wind and storm. His windwalk reaches farther than
+that of other Ethermancers, his cyclone hits harder, and the air elemental he
+conjures is always a huge one.
+An Ethermancer of level 30 may take this path from an Ethermancer teacher.
+==See also==
+Ethermancer, Windwalk, Cyclone
+==Allowed races==
+* Human, Orc, Grey Elf, Tiefling, Drow Elf, Kobold, Halfling, Goblin,
+Githzerai, Githyanki
+==Innate abilities==
+None.
+==Skills==
+None.
+==Spells==
+4th Circle: sense follower
+5th Circle: conjure air
+7th Circle: cyclone, forked lightning, wind tunnel
+8th Circle: etheric gust, wall of air
+9th Circle: binding wind, lightning ring, razor wind, way of the wind
+10th Circle: greater ethereal recharge, windrage
+11th Circle: ethereal alliance, hurricane
+12th Circle: ethereal travel
+#0
+
+Templar
+Templar - Last Edited: 2027-01-01
+=================================
+The Templar can command more of the celestial beings he calls than other
+Theurgists. From level 31 his life bolt spends some of his own life force for
+added power.
+No race can choose this path at present.
+==See also==
+Theurgist
+==Allowed races==
+None at present.
+==Innate abilities==
+*vision of the dead (obtained at level 31)
+*unholy alliance (obtained at level 31)
+ ally (obtained at level 41)
+'*' Designates passive ability.
+==Skills==
+30th Level: 1h bludgeon, 2h bludgeon
+==Spells==
+7th Circle: destroy undead
+#0
+
+Thaumaturge
+Thaumaturge - Last Edited: 2027-01-01
+=====================================
+The Thaumaturge lands his melee blows with the accuracy of a seasoned fighter,
+and his energy drain is stronger than that of other Theurgists.
+No race can choose this path at present.
+==See also==
+Theurgist
+==Allowed races==
+None at present.
+==Innate abilities==
+ remort (obtained at level 46)
+'*' Designates passive ability.
+==Skills==
+30th Level: 1h piercing, 1h slashing
+==Spells==
+4th Circle: continual light
+8th Circle: holy blade
+9th Circle: call deva
+#0
+
+Unspecialization
+Unspecialization - Last Edited: 2027-01-01
+==========================================
+At an unspecialization altar, 'pray altar' removes your current specialization
+for 10 epic points. Your skills are updated to match your base class and your
+prepared spells are forgotten. You may then choose a new specialization from a
+teacher.
+==See also==
+Specialization, Epic
+#0
+
+Violator
+Violator - Last Edited: 2027-01-01
+==================================
+The Violator gets one extra attack with his primary weapon each round. He may
+also consume a foe who suffers from decaying flesh.
+An Anti-Paladin of level 30 may take this path from an Anti-Paladin teacher.
+This path gives up: bash, battle ecstasy, cleave, guard, mounted combat,
+rescue, skewer.
+==See also==
+Anti-Paladin, Decaying Flesh, Consume
+==Allowed races==
+* Orc, Duergar Dwarf, Tiefling, Drow Elf, Goblin, Githyanki
+==Innate abilities==
+None.
+==Skills==
+1st Level: double attack
+30th Level: restrain, tainted blade, taunt
+51st Level: triple attack
+56th Level: quadruple attack
+==Spells==
+3rd Circle: decaying flesh
+4th Circle: unmaking
+#0
+
+Warding Faith
+Warding Faith - Last Edited: 2027-01-01
+=======================================
+Warding Faith is the shield a Healer's faith raises around him. The ward
+absorbs damage until it is spent, and holds 3 points for each level of the
+Healer. It refills over about two minutes, and healing others restores some of
+it at once.
+Epic Warding Faith makes the ward larger.
+Clerics of the Healer path gain it at level 30. It is always active.
+==See also==
+Healer, Epic Warding Faith
